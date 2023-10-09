@@ -52,6 +52,14 @@
 
 </details>
 
+<details>
+<summary>Quand la machine a fini son de démarrer, vous aurez une adresse IP qu'il faudra taper dans la barre de recherche de votre navigateur
+</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/ab5dba8f-b7fd-4071-95d0-fb94d1cf55f1">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/f230d135-25d6-4f3f-a360-21bea28470e6">
+
+</details>
+
 
 
 # 2. Installer sur cet hyperviseur trois VMs centos 7 (ou autre). 
