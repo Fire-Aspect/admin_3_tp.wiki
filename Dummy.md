@@ -94,3 +94,5 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/842f4f4b-edad-428a-b2fc-876c79c5bd33">
 
 </details>
+
+### Remarque : Il faut s'assurer de cochez cette case sans laquelle, vous n'aurez pas de connexion internet
