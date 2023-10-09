@@ -45,6 +45,16 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/dc266bdb-57de-4aac-b8c1-14a68d810866">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/e4d6ae1d-03d3-426f-8981-4a720a139a2c">
 
+</details>
 
+<details>
+<summary>Allez dans l'onglet 'Machines virtuelles' -> Cliquer sur 'Créer/Enregistrer une machine virtuelle'.<br> Veuillez choisir le premier choix 'Créer une machine virtuelle' -> Cliquer sur 'suivant'.</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/0148c735-550d-422e-9740-65f9232efb9c">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/8833fd64-e458-43ec-8ccd-bdeed02de8a0">
 
+</details>
+
+<details>
+<summary></summary>
+<img src="">
 </details>
