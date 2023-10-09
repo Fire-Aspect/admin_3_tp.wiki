@@ -28,7 +28,7 @@ Etape supplementaire pour l'installation des machines virtuelles dans ESXi:
 
 </details>
 
-
+<br><br>
 
 <details>
 <summary> 
