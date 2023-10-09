@@ -75,3 +75,16 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 
 </details>
 
+<details>
+<summary>Démarrer l'installation de l'image CentOS</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/b85e82da-81ed-4994-9b74-ff71c5418da8">
+
+</details>
+
+<details>
+<summary>Scroller en bas, dans 'système', cliquez sur 'destinatin de l'installation'. Choisissez le disque local '16GiO'.</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/b081b0f7-fcf9-408a-9be8-64acec689fa6">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/81db0bc2-b6c9-4604-96a6-72f622d161e4">
+
+</details>
+
