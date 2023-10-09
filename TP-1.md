@@ -112,6 +112,18 @@
 # 3. Configurez le vswitch de l'hyperviseur afin d’avoir deux VLANs
 
 
+<details>
+<summary>Aller dans l'onglet mise en réseau, ajouter un groupe de ports, leur donner comme nom Vlan10 et Vlan20, avec comme ID 10 et 20</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/563fe202-0dc7-4333-af0b-e70079764b62">
+</details>
+
+<details>
+<summary>Aller dans les parametres de la VM client et modifier "adaptateur réseau 1" afin d'y selectioner Vlan10 </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/563fe202-0dc7-4333-af0b-e70079764b62">
+</details>
+
+Faire la même chose avec la VM serveur, en selectionant Vlan20
+
 # 4. Configurer le routeur pour router entre les 2 VLANS
 
 <details>
