@@ -2,6 +2,8 @@
 
 
 # 1. Installer un hyperviseur vmware ESXi dans une VM sur votre machine locale
+      <details>
+      </details>
 
 
 # 2. Installer sur cet hyperviseur trois VMs centos 7 (ou autre). 
