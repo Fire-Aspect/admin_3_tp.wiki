@@ -37,3 +37,14 @@ Etape supplementaire pour l'installation des machines virtuelles dans ESXi:
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/6ee656fc-37e4-4375-acb8-6a63ebc02735")
 
 </details>
+
+<details>
+<summary> 
+Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans l'écran qui s'affiche -> Choisissez votre image CentOS (dans ce cas-ci).
+</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/dc266bdb-57de-4aac-b8c1-14a68d810866">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/e4d6ae1d-03d3-426f-8981-4a720a139a2c">
+
+
+
+</details>
