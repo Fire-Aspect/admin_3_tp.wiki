@@ -2,11 +2,11 @@
 
 
 # 1. Installer un hyperviseur vmware ESXi dans une VM sur votre machine locale
-      <details>
-      <summary>* Ouvrez VMWare et allez dans "File -> New Virtual Machine" </summary>
+
+      <details> <summary>* Ouvrez VMWare et allez dans "File -> New Virtual Machine" </summary>
       <br>
       
-![1](https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/975a1d06-c44b-4f0a-8c17-f1d66f3ab4b8)
+      ![1](https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/975a1d06-c44b-4f0a-8c17-f1d66f3ab4b8)
 
       </details>
 
