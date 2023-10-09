@@ -55,6 +55,8 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 </details>
 
 <details>
-<summary></summary>
-<img src="">
+<summary>Vous devez choisir un nom et le système d'exploitation de votre image -> 'Suivant' -> Choisissez le disque dure que vous avez configuré dans l'étape supplémentaire (le disque dur de 48GB) -> 'Suivant'</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/353baad8-98e5-4495-a174-9868699dff53">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/0d5fc97b-6da3-4aae-b87c-5530b76bee3d">
+
 </details>
