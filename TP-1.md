@@ -36,7 +36,7 @@
 </details>
 
 <details>
-<summary>Ensuite selectionnez le disque d'installation, appuyez sur 'Enter' et puis veuillez choisir le bon clavier</summary>
+<summary>Ensuite selectionnez le disque d'installation, appuyez sur 'Enter'. Puis veuillez choisir le bon clavier</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/98c6853a-9c02-4ba8-afbc-0622bc3a2eb5">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/299909b6-e455-4a1e-a5e6-961791093cae">
 
