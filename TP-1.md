@@ -69,7 +69,7 @@
 
 # 2. Installer sur cet hyperviseur trois VMs centos 7 (ou autre). 
 
-Etape supplementaire pour l'installation des machines virtuelles dans ESXi:
+### Etape supplementaire pour l'installation des machines virtuelles dans ESXi:
 
 <details>
 <summary>Allez dans 'Settings' de votre machine ESXi. Dans 'Hardware' cliquez sur 'Add'.<br> Ici, vous allez ajouter un disque dur (Hard Disk). </summary>
