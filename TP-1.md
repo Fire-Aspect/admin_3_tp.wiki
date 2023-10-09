@@ -3,8 +3,11 @@
 
 # 2. Installer sur cet hyperviseur trois VMs centos 7 (ou autre). 
 Installez les packages appropriés pour que : 
+
  . Une serve de client
+
  . Une autre de serveur web
+
  . Une dernière de routeur
 
 
