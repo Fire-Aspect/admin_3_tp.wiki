@@ -4,8 +4,7 @@
 # 1. Installer un hyperviseur vmware ESXi dans une VM sur votre machine locale
 
 <details> 
-![1](https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/a56aa65e-d2a7-439e-b710-7f22af3a5b19)
-
+<img alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" src='https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/a56aa65e-d2a7-439e-b710-7f22af3a5b19' />
 </details>
 
 
