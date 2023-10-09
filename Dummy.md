@@ -103,3 +103,15 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/fe66c865-5402-4531-a924-bd7636619649">
 
 </details>
+
+**Répétez ces étapes pour créer la machine serveur et la machine routeur**
+
+Pour chaque machine il faut installer les packages pour chaque poste.
+
+**Client:**
+Dans la ligne de commandes, installez les packages suivants:
+- yum update
+- yum install net-tools
+- yum install bind-utils
+- yum install traceroute
+- yum install nano
