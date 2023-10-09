@@ -146,7 +146,7 @@ Faire la même chose avec la VM serveur, en selectionant Vlan20
 Enfin redémarrer le routeur avec: service network restart
 
 
-# 5. Déplacer le client dans une VLAN
+# 5. Déplacer les machines dans leurs VLAN respectives
 
 
-# 6. Déplacer le serveur web dans l'autre VLAN
+
