@@ -21,8 +21,11 @@ Etape supplementaire pour l'installation des machines virtuelles dans ESXi:
 </details>
 
 <details>
-<summary>Allez dans le site web de votre machine, et allez dans l'onglet 'Storage'. Cliquez sur 'Nouvelle banque de données'". Appuyez sur la première option ->  Cliquez sur 'suivant'.</summary>
+<summary>Allez dans le site web de votre machine, et allez dans l'onglet 'Storage'. Cliquez sur 'Nouvelle banque de données'". Appuyez sur la première option ->  Cliquez sur 'suivant'. Choisissez un nom pour votre disque et puis cliquez sur 'suivant' jusqu'à la fin. Pour cliquer sur 'Terminer'</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/16b27425-2f82-4eb3-965c-937b94c30182">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/93911d48-b82f-4d1d-81b3-8abb0000e63e">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/4907a84a-66ff-4454-bea1-d2549ccc339d">
+
+
 
 </details>
