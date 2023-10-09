@@ -60,3 +60,11 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/0d5fc97b-6da3-4aae-b87c-5530b76bee3d">
 
 </details>
+
+<details>
+<summary>Veuillez scroller en bas et cliquer sur Lecteur CD/DVD -> Veuillez choisir 'Fichier ISO banque de données'. Chercher l'image CentOS dans votre banque de données -> Cliquez sur 'Suivant' jusqu'à terminer la création de la nouvelle machine virtuelle</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/99403001-fe0d-4eec-975b-aa54337e3e2e">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/956db5b2-51a5-4c5f-abf1-2fd31fff2965">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/28c0d6ad-63b9-4aa6-bf74-12f958d71020">
+
+</details>
