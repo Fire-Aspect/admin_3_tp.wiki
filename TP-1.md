@@ -48,6 +48,7 @@
 </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/5ca294f1-7e0a-4de7-b3e4-e509317b40c0">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/02aaeb5c-fc71-4f22-9197-c0310be5ead5">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/06a53886-f6b2-4845-839f-e2fc7d303b55">
 
 </details>
 
