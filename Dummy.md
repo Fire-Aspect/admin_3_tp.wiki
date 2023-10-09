@@ -106,7 +106,7 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 
 **Répétez ces étapes pour créer la machine serveur et la machine routeur**
 
-#### Pour chaque machine il faut installer les packages pour chaque poste.
+## Pour chaque machine il faut installer les packages pour chaque poste.
 
 **Client:**
 Dans la ligne de commandes, installez les packages suivants:
