@@ -1,5 +1,3 @@
-</details>
-
 Etape supplementaire pour l'installation des machines virtuelles dans ESXi:
 
 <details>
@@ -11,7 +9,7 @@ Etape supplementaire pour l'installation des machines virtuelles dans ESXi:
 </details>
 
 <details>
-<summary>Sélectionnez les options par défaut dans la configuration : Disk Type -> SCSI -> 'Next' -> Create a new virtual disk -> 'Next' -> Taille : 48 GB -> 'Next'. <br> Vous pouvez choisir un nom pour le disque que vous venez de créer.</summary>
+<summary>Sélectionnez les options par défaut dans la configuration : Disk Type -> SCSI -> 'Next' -> Create a new virtual disk -> 'Next' -> Taille : 48 GB -> 'Next'. <br> Vous pouvez choisir un nom pour le disque que vous venez de créer. Redémarrer la machine. </summary>
 1. <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/45e58f49-e829-420e-81a5-3174f89baea7"><br>
 
 2. <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/a522c44e-f0b5-45cf-974b-bbc29b8fdb02"><br>
@@ -19,5 +17,12 @@ Etape supplementaire pour l'installation des machines virtuelles dans ESXi:
 3. <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/ec28d8ca-77e1-4b79-9787-ba474ff6195c"><br>
 
 4.<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/e70b8068-cf5e-4d11-95d4-0e477b6ea2b9">
+
+</details>
+
+<details>
+<summary>2.2 Allez dans le site web de votre machine, et allez dans l'onglet 'Storage'. Cliquez sur 'Nouvelle banque de données'". Appuyez sur la première option ->  Cliquez sur 'suivant'.</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/16b27425-2f82-4eb3-965c-937b94c30182">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/93911d48-b82f-4d1d-81b3-8abb0000e63e">
 
 </details>
