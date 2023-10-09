@@ -102,6 +102,11 @@
 
 <br><br>
 
+<details>
+<summary> Attention : Vous aurez un message en vous indiquant que le contenu du disque que vous avez selectionné sera éffacé. Veuillez faire attention à choisir le disque de 48Gb que vous avez créé.</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/6ee656fc-37e4-4375-acb8-6a63ebc02735")
+
+</details>
 
 
 # 3. Configurez le vswitch de l'hyperviseur afin d’avoir deux VLANs
