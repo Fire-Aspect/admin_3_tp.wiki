@@ -5,13 +5,15 @@
 
 <details>
 <summary>Ouvrez VMWare et allez sur "File -> New Virtual Machine" </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/4075ce20-5144-48ba-b1b7-6925c433fc8a">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/7c98e8b3-b39f-4052-9a8c-473c58a56102">
 
 </details>
 
 <details>
 <summary>Choisissez votre image ESXi dans l'emplacement où se trouve </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/7c98e8b3-b39f-4052-9a8c-473c58a56102">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/16244f38-d737-4dbd-a1fc-195957144a0e">
+
+
 
 </details>
 
