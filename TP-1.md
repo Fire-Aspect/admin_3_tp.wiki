@@ -111,15 +111,6 @@ Attention : Vous aurez un message en vous indiquant que le contenu du disque que
 </details>
 
 
-Installez les packages appropriés pour que : 
-
- - Une serve de client
-
- - Une autre de serveur web
-
- - Une dernière de routeur
-
-
 
 # 3. Configurez le vswitch de l'hyperviseur afin d’avoir deux VLANs
 
