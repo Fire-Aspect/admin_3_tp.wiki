@@ -1,4 +1,5 @@
 # Schéma de l'infrastructure 
+![Schéma infrastructure admin 3](https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/f5453b37-bb46-4535-9a45-3f1bcf86a438)
 
 
 # 1. Installer un hyperviseur vmware ESXi dans une VM sur votre machine locale
