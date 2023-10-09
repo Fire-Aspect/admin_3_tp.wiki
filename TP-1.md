@@ -10,6 +10,11 @@
 
       </details>
 
+<details>
+<summary>Example</summary>
+This is a dropdown with text!
+</details>
+
 
 # 2. Installer sur cet hyperviseur trois VMs centos 7 (ou autre). 
 Installez les packages appropriés pour que : 
