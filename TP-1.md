@@ -17,7 +17,7 @@
 </details>
 
 <details>
-<summary>Spécifier la taille du disque de votre machine virtuelle</summary>
+<summary>Spécifier la taille du disque de votre machine virtuelle. Assurez vous de choisir l'option 'Store virtual disk as a single file'</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/a19059a5-bf00-4428-94bc-7d7106f52a9c">
 
 </details>
