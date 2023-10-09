@@ -68,6 +68,48 @@
 
 
 # 2. Installer sur cet hyperviseur trois VMs centos 7 (ou autre). 
+
+Etape supplementaire pour l'installation des machines virtuelles dans ESXi:
+
+<details>
+<summary>Allez dans 'Settings' de votre machine ESXi. Dans 'Hardware' cliquez sur 'Add'.<br> Ici, vous allez ajouter un disque dur (Hard Disk). </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/7e171d91-4bcb-4f96-a581-007c78af6842">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/db00c963-c3cc-41e2-9e63-ecd7b422db83">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/6e8492ba-e12b-44de-b47b-a458c0145a8a">
+
+</details>
+
+<details>
+<summary>Sélectionnez les options par défaut dans la configuration : Disk Type -> SCSI -> 'Next' -> Create a new virtual disk -> 'Next' -> Taille : 48 GB -> 'Next'. <br> Vous pouvez choisir un nom pour le disque que vous venez de créer. Redémarrer la machine. </summary>
+1. <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/45e58f49-e829-420e-81a5-3174f89baea7"><br>
+
+2. <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/a522c44e-f0b5-45cf-974b-bbc29b8fdb02"><br>
+
+3. <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/ec28d8ca-77e1-4b79-9787-ba474ff6195c"><br>
+
+4.<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/e70b8068-cf5e-4d11-95d4-0e477b6ea2b9">
+
+</details>
+
+<details>
+<summary>Allez dans le site web de votre machine, et allez dans l'onglet 'Storage'. Cliquez sur 'Nouvelle banque de données'". Appuyez sur la première option ->  Cliquez sur 'suivant'. Choisissez un nom pour votre disque et puis cliquez sur 'suivant' jusqu'à la fin. Pour cliquer sur 'Terminer'</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/16b27425-2f82-4eb3-965c-937b94c30182">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/93911d48-b82f-4d1d-81b3-8abb0000e63e">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/4907a84a-66ff-4454-bea1-d2549ccc339d">
+
+</details>
+
+<br><br>
+
+<details>
+<summary> 
+!!! Attention : Vous aurez un message en vous indiquant que le contenu du disque que vous avez selectionné sera éffacé. Veuillez faire attention à choisir le disque de 48Gb que vous avez créé.
+</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/6ee656fc-37e4-4375-acb8-6a63ebc02735")
+
+</details>
+
+
 Installez les packages appropriés pour que : 
 
  - Une serve de client
