@@ -95,4 +95,4 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 
 </details>
 
-### Remarque : Il faut s'assurer de cochez cette case sans laquelle, vous n'aurez pas de connexion internet
+##### Remarque : Il faut s'assurer de cochez cette case sans laquelle, vous n'aurez pas de connexion internet
