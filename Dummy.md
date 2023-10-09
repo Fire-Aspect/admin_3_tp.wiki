@@ -68,3 +68,10 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/28c0d6ad-63b9-4aa6-bf74-12f958d71020">
 
 </details>
+
+<details>
+<summary>Mettez sous tension la machine virtuelle. Cliquez sur 'Console' -> 'Ouvrir une console de navigateur.</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/f45f3c1f-265f-4fa5-a66a-65ed3ae0c66a">
+
+</details>
+
