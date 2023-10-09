@@ -115,3 +115,9 @@ Dans la ligne de commandes, installez les packages suivants:
 - yum install bind-utils
 - yum install traceroute
 - yum install nano
+
+**Serveur**:
+- yum install httpd
+Puis:
+- systemctl start httpd
+Pour démarrer le service
