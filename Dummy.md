@@ -82,9 +82,15 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 </details>
 
 <details>
-<summary>Scroller en bas, dans 'système', cliquez sur 'destinatin de l'installation'. Choisissez le disque local '16GiO'.</summary>
+<summary>Scroller en bas, dans 'système', cliquez sur 'destination de l'installation'. Choisissez le disque local '16GiO'.</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/b081b0f7-fcf9-408a-9be8-64acec689fa6">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/81db0bc2-b6c9-4604-96a6-72f622d161e4">
 
 </details>
 
+<details>
+<summary>Cliquez sur 'Nom d'hôte et réseau' et cochez la case pour activez l'adaptateur ethernet</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/b937532f-7b08-4e48-a3d3-bd6958955872">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/842f4f4b-edad-428a-b2fc-876c79c5bd33">
+
+</details>
