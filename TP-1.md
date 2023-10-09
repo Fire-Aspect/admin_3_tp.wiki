@@ -22,6 +22,12 @@
 
 </details>
 
+<details>
+<summary>Finalisez l'installation en cliquant sur 'Finish' </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/afef0412-1221-4655-98fc-31e4bdaabb1d">
+
+</details>
+
 
 
 # 2. Installer sur cet hyperviseur trois VMs centos 7 (ou autre). 
