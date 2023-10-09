@@ -239,5 +239,38 @@ Enfin redémarrer le routeur avec: service network restart
 
 # 5. Déplacer les machines dans leurs VLAN respectives
 
+Après avoir configurer le routeur pour faire communiquer les deux VLAN entre elles et vers l'extérieur, nous allons donc mettre les machines dans leurs VLAN respectives.
+
+<details>
+<summary>Rendez-vous dans le menu "Mise en réseau" sur la gauche pour créer les groupes de ports (VLANs)</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/90ec60af-bb46-4e63-be72-50e632dd6a7e">
+</details>
+
+<details>
+<summary>Cliquez sur "Ajouter un groupe de port". Ensuite nommez votre groupe de ports (VLAN) et indiquez l'ID de celui-ci, c'est ce qui permet de les différenciés car l'ID de chaque VLAN serra vue comme une sorte de tag dans les communications du sous-réseau (réseau qui comprend le client, le routeur et le serveur)
+
+Faites cette manipulation affin d'obtenir deux groupes de ports avec des ID et noms différent (VLAN).
+</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/f359de97-d3cf-4f9a-a22e-06340b54ca7a">
+</details>
+
+<details>
+<summary>Maintenant que les VLANS ont été crées ils faut bien y mettre des machines.
+
+Rendez-vous dans le menu "Machines virtuelles", là faite un clic droit sur la machine client et aller dans le sous-menu "modifier les paramètres".
+</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/3459e718-bd95-4511-9a62-dbbf76b01d10">
+</details>
+
+<details>
+<summary>Descendez jusque "Adaptateur réseau 1" et dans le menu déroulant sélectionnez "Client" car on veut mettre la machine client dans la VLAN "Client". 
+
+Faites la même manipulation avec la machine serveur en la mettant dans le VLAN serveur.
+
+Et voilà vos machines sont dans leurs VLAN respectives. Vous êtes finalement prêt !
+</summary>
+<img src="
+https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/c4a60012-de8e-4a7c-a32f-25fc440976d5">
+</details>
 
 
