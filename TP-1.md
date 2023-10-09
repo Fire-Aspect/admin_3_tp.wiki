@@ -44,8 +44,8 @@
 
 <details>
 <summary>Choisissez un mot de passe pour l'utilisateur 'root', appuyez sur 'Enter'. Ensuite appuyez F11 pour démarrer l'installation</summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/98c6853a-9c02-4ba8-afbc-0622bc3a2eb5">
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/299909b6-e455-4a1e-a5e6-961791093cae">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/5ca294f1-7e0a-4de7-b3e4-e509317b40c0">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/02aaeb5c-fc71-4f22-9197-c0310be5ead5">
 
 </details>
 
