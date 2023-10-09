@@ -44,7 +44,7 @@
 
 <details>
 <summary>Choisissez un mot de passe pour l'utilisateur 'root', appuyez sur 'Enter'. Ensuite appuyez F11 pour démarrer l'installation <br>
-  Quand c'est fait, Appuyez sur 'Enter' pour redémarrer la machine virtuelle.
+    Quand c'est fait, Appuyez sur 'Enter' pour redémarrer la machine virtuelle.
 </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/5ca294f1-7e0a-4de7-b3e4-e509317b40c0">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/02aaeb5c-fc71-4f22-9197-c0310be5ead5">
