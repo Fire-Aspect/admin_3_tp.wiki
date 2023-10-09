@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary>Choisissez votre image ESXi dans l'emplacement où se trouve </summary>
+<summary>Choisissez votre image ESXi dans l'emplacement de votre disque</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/16244f38-d737-4dbd-a1fc-195957144a0e">
 
 
