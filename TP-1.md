@@ -56,6 +56,7 @@
 <summary>Quand la machine a fini de démarrer, vous aurez une adresse IP qu'il faudra taper dans la barre de recherche de votre navigateur. Tapez vos identifiants et vous aurez accès à l'interface de votre machine ESXi</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/ab5dba8f-b7fd-4071-95d0-fb94d1cf55f1">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/f230d135-25d6-4f3f-a360-21bea28470e6">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/aa20768a-d109-4137-9380-59c071e0e472">
 
 </details>
 
