@@ -5,7 +5,7 @@
 
 <details>
 <summary>Ouvrez VMWare et allez sur "File -> New Virtual Machine" </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/7c98e8b3-b39f-4052-9a8c-473c58a56102">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/e89f6922-d363-45e6-b0a6-3b3123d427f1">
 
 </details>
 
