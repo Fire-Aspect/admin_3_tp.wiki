@@ -33,6 +33,12 @@
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/fbc802b7-f982-4208-b1b6-71d0e4d699a0">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/3debfb67-fc2d-4236-944b-b90b2b77dc41">
 
+</details>
+
+<details>
+<summary>Ensuite selectionnez le disque d'installation, appuyez sur 'Enter' et puis veuillez choisir le bon clavier</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/98c6853a-9c02-4ba8-afbc-0622bc3a2eb5">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/299909b6-e455-4a1e-a5e6-961791093cae">
 
 </details>
 
