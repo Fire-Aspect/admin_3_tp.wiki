@@ -96,3 +96,10 @@ Cliquez sur 'Explorateur de banque de données -> Puis sur 'Télécharger' dans 
 </details>
 
 **Remarque : Il faut s'assurer de cochez cette case sans laquelle, vous n'aurez pas de connexion internet**
+
+<details>
+<summary>Démarrer l'installation. Choisissez un mot de passe pour l'utilisateur administrateur et, si vous avez besoin de l'utilisateur.</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/a90159ed-7da7-41af-97c3-098324cea2fd">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/fe66c865-5402-4531-a924-bd7636619649">
+
+</details>
