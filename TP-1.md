@@ -1,3 +1,6 @@
+# Schéma de l'infrastructure 
+
+
 # 1. Installer un hyperviseur vmware ESXi dans une VM sur votre machine locale
 
 
