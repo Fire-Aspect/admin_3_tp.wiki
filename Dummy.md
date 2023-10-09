@@ -26,6 +26,11 @@ Etape supplementaire pour l'installation des machines virtuelles dans ESXi:
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/93911d48-b82f-4d1d-81b3-8abb0000e63e">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/4907a84a-66ff-4454-bea1-d2549ccc339d">
 
+</details>
 
+Attention : Vous aurez un message en vous indiquant que le contenu du disque que vous avez selectionné sera éffacé. Veuillez faire attention à choisir le disque de 48Gb que vous avez créé.
+
+<details>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/92795126/6ee656fc-37e4-4375-acb8-6a63ebc02735")
 
 </details>
