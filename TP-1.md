@@ -78,9 +78,27 @@ Installez les packages appropriés pour que :
 
 # 4. Configurer le routeur pour router entre les 2 VLANS
 
+<details>
+<summary>Aller dans les parametres de la 3e VM, qui servira de routeur et ajouter deux adaptateurs réseau, un pour vlan 10, un pour vlan 20</summary>
+![Capture d’écran 2023-10-09 135729](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/add52242-33ef-45f2-81b4-f46da85d43db)
+</details>
+
+
+<details>
+<summary>Entrer dans la VM routeur et éditer le fichier /etc/sysctl.conf, normalement celui-ci ne contiend que des commentaires. Y inscrire: net.ipv4.ip_forward = 1</summary>
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/c71eef5a-c7bf-403d-84c4-e24b3099d7be)
+</details>
+
+
+
+<details>
+<summary>Confirmer la modification avec sysctl -p /etc/sysctl.conf </summary>
+</details>
+
+Enfin redémarrer le routeur avec: service network restart
+
 
 # 5. Déplacer le client dans une VLAN
 
 
 # 6. Déplacer le serveur web dans l'autre VLAN
-
