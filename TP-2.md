@@ -42,7 +42,9 @@ Il s'agit de "conteneurs administratifs" dans une active directory. Elle regroup
 - 2 : Qu’est-ce qu’une GPO? A quoi ça sert?
 
 Une Group Policy object est un ensemble de règles et d'actions que l'on applique sur des machines, ce qui permet de rapidement et automatiquement configurer des postes utilisateurs par exemple. Cette configuration se fait sur deux niveau: niveau machine et niveau utilisateur.
+
 Une policy niveau machine permet de configurer Windows en lui-même
+
 Une policy niveau utilisateur permet de configurer l'environnement de l'utilisateur
 
 - 3 : Dans les User Groups, quelle est la différence entre un Security Group et un
