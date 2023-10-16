@@ -9,8 +9,15 @@
 
 # 2. Installation d'un windows serveur
 
+## Créer la VM  
+
+## Configurer la VM en Windows Serveur
+
 # 3. Créer des VM 
 
+## Créer la VM client
+
+# Créer la VM de monitoring
 
 <details>
 <summary>installer openvpn</summary>
