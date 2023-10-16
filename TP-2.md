@@ -30,6 +30,7 @@ Démarer la machine 4321
 
 
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/7a105653-ccec-4248-bb03-90d9bbb62306)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/e149c57c-3853-4541-93f3-80e7d5496232)
 
 
 
