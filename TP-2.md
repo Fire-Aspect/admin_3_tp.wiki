@@ -17,7 +17,7 @@
 
 ## Créer la VM client
 
-# Créer la VM de monitoring
+## Créer la VM de monitoring
 
 <details>
 <summary>installer openvpn</summary>
