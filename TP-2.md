@@ -24,9 +24,12 @@
 
 - 1 : Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
 
+Il s'agit de "conteneurs administratifs" dans une active directory. Elle regroupe un ensemble de machine et/ou d'utilisateurs qui ont les mêmes besoins administratifs.
+
 
 - 2 : Qu’est-ce qu’une GPO? A quoi ça sert?
 
+Une Group Policy object est un ensemble de règles et d'actions que l'on applique sur des machines, ce qui permet de rapidement et automatiquement configurer des postes utilisateurs par exemple.
 
 - 3 : Dans les User Groups, quelle est la différence entre un Security Group et un
 Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
