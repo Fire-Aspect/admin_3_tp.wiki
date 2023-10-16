@@ -6,7 +6,7 @@
 <summary>installer openvpn</summary>
 </details>
 <details>
-2) dans la barre de taches, clic droit sur le logo et importer le fichier de config "students.ovpn"
+<summary>dans la barre de taches, clic droit sur le logo et importer le fichier de config "students.ovpn"</summary>
 </details>
 <details>
 <summary>Se connecter avec son identifiant ephec (HExxxxxx) et mot de passe donné par les profs</summary>
