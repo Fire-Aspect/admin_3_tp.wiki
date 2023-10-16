@@ -1,5 +1,15 @@
 
-# 1. Mise en place du labo
+# 1. Prise en main ESX
+
+## Accès à l’ESXi
+
+## Configuration réseau de l’ESXi
+
+## Configuration du stockage distant
+
+# 2. Installation d'un windows serveur
+
+# 3. Créer des VM 
 
 
 <details>
