@@ -16,6 +16,8 @@
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/e9058dd7-4633-453c-a81f-35bce638c154">
 </details>
 
+
+
 <details>
 <summary>Aller sur https://hyp-03.lssystem.be et se connecter avec les mêmes identifiants</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/7845ac2a-18de-4d7b-b90d-fbdc8fd7884b">
@@ -23,6 +25,8 @@
 
 
 
+Démarer la machine 4321 
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/b501f883-e174-4375-8dd8-e6a17d67da41)
 
 
 
@@ -37,7 +41,9 @@ Il s'agit de "conteneurs administratifs" dans une active directory. Elle regroup
 
 - 2 : Qu’est-ce qu’une GPO? A quoi ça sert?
 
-Une Group Policy object est un ensemble de règles et d'actions que l'on applique sur des machines, ce qui permet de rapidement et automatiquement configurer des postes utilisateurs par exemple.
+Une Group Policy object est un ensemble de règles et d'actions que l'on applique sur des machines, ce qui permet de rapidement et automatiquement configurer des postes utilisateurs par exemple. Cette configuration se fait sur deux niveau: niveau machine et niveau utilisateur.
+Une policy niveau machine permet de configurer Windows en lui-même
+Une policy niveau utilisateur permet de configurer l'environnement de l'utilisateur
 
 - 3 : Dans les User Groups, quelle est la différence entre un Security Group et un
 Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
