@@ -7,3 +7,6 @@ images ici
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/a23a8f2a-4cd6-4c00-b610-7824fbe9f9c5)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/e7a1ca25-4f92-47cb-9a05-c67fc7b01588)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/6d14a5e9-75d4-46e4-9e92-15c96f85061e)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/04a1b8c3-4618-4780-835d-a8ab46e7a9e5)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/509ae9ae-63c1-441e-afbe-7249d882ee66)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/40079ff5-8a9d-4288-9085-dcddd500cd63)
