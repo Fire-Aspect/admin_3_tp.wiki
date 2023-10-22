@@ -19,4 +19,8 @@ images ici
 #installetion windows serveur
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f1a64da7-7114-4b66-be6f-6ba7381782e0)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7edfda53-001f-41f6-afda-714a3ce98208)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/4c64122d-780b-4d1a-8d33-5380717684ea)
+
+
 
