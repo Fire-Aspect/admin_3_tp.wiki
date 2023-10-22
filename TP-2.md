@@ -13,6 +13,60 @@
 
 ## Créer la VM  
 
+<details>
+<summary> -Cliquez sur  "Créer/enregistrer une VM"  </summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
+</details>
+
+<details>
+<summary>-Appuyez sur "Créer une machine virtuelle"  + suivant :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f1a64da7-7114-4b66-be6f-6ba7381782e0">
+</details>
+
+
+<details>
+<summary>-Choisissez un nom à votre VM ex: "Windows_server_1" +  "Windows" + (`Microsoft Windows Server 2022(64bits)`) + "suivant" :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7edfda53-001f-41f6-afda-714a3ce98208">
+</details>
+
+
+<details>
+<summary>-Sélectionnez la banque de données "Datastore" + suivant :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/4c64122d-780b-4d1a-8d33-5380717684ea">
+</details>
+
+
+<details>
+<summary>-Indiquez les configurations de la VM souhaitées ( ex :  2048Mo de RAM , 50Go de ROM)  et choisissez dans "provisionnement du disque"  l’option " A provisionnement dynamique"  :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/5201d0cc-7dc7-4078-87c9-552b352e1131">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/0487bcf0-e830-435a-b36e-3f1702f6d1f5">
+</details>
+
+
+<details>
+<summary>-Dans  "lecteur de CD/DVD 1"  choisissez  "Fichier ISO banque de données"  puis  "parcourir"  pour indiquer l’emplacement de l’ISO  (disponible  dans le datastore ISO (fichier SERVER_EVAL_x64FRE_en-us.iso) +   "SELECTIONNER"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/656cfb5f-bdc5-4119-b9fb-cc22d49e221a">
+</details>
+
+ 
+<details>
+<summary>-Vous voyez maintenant le résumé des configurations choisies, si tout est correct cliquez sur  "Terminer"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/72b0d255-84ef-4e8a-b4f2-183a1a0af7e2">
+</details>
+
+<details>
+<summary>-La VM s'affiche dans l'onglet "Machines virtuelles"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/8548acc1-1232-492d-8ca1-ed5e0e49bec6">
+</details>
+
 ## Configurer la VM en Windows Serveur
 
 # 3. Créer des VM 
