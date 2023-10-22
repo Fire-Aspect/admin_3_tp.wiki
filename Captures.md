@@ -13,3 +13,10 @@ images ici
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/2b1541ee-3593-4638-88c7-fc8daf3d646f)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/2d55e023-fd78-41ca-a690-c2104fed4b27)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/3e537f7f-9c6c-4369-8fdb-4808a16a5ee5)
+
+#nouvelle partie ajoutée
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/15e50eae-31c8-41d5-bbae-308c330adc1c)
+#installetion windows serveur
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f1a64da7-7114-4b66-be6f-6ba7381782e0)
+
