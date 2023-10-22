@@ -3,6 +3,8 @@
 
 ## Accès à l’ESXi
 
+## Modifier l'hostname et l'iqn
+
 ## Configuration réseau de l’ESXi
 
 ## Configuration du stockage distant
