@@ -25,6 +25,9 @@ images ici
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/0487bcf0-e830-435a-b36e-3f1702f6d1f5)
 
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/656cfb5f-bdc5-4119-b9fb-cc22d49e221a)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/72b0d255-84ef-4e8a-b4f2-183a1a0af7e2)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/8548acc1-1232-492d-8ca1-ed5e0e49bec6)
+
 
 
 
