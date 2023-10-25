@@ -50,6 +50,8 @@ images ici
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/a126dc97-87e4-4db9-9b5c-f0e4ff574670)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/baafbe67-6144-4739-aac8-116ffe8adb8a)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/8b611ab5-7151-4158-a698-b321411e1294)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/5f8a1f8c-6173-4415-9724-62b322b74c01)
+
 
 
 
