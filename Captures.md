@@ -95,6 +95,17 @@ images ici
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/d50fb8f2-d3db-4bcf-91b4-f410f320bba6)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/5b813343-3f34-4792-8af1-b1c4fd925717)
 
+#création des autres VM
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/1b708b6a-af35-4a86-a35a-4a0fe05f2e36)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/a04c0c62-f7ba-4c2f-878f-5e224228f1de)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7c7e3bbc-f2e9-4fe8-9369-2973294c9932)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/fcd153c4-0c0e-448b-8ca4-cb53fd959ce7)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f54a0f62-cac6-4f7b-a165-88af5e4a487f)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/8a4948d7-1a68-4cc2-9966-9db5207693ea)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f254ddbb-a082-42ae-b097-0d4ccb5cdf2f)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/22f1d04a-9fe3-4db9-9555-3b7f1e21faf5)
+
+
 
 
 
