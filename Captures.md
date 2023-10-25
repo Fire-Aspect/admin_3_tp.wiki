@@ -45,6 +45,8 @@ images ici
 
 #installation windows server partie 2
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/40ca798e-424e-471a-85df-280dafdaf8d4)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/06f23649-2f0e-4e3e-a142-508623cba8ef)
+
 
 
 
