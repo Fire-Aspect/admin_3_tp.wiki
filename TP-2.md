@@ -69,9 +69,13 @@
 
 ## Configurer la VM en Windows Serveur
 
-première partie à faire après
-### Installetion de "VM tootls"
-ajouter une capture pour l'installation de "VM tootls"
+
+### Installetion de "VM tools"
+
+<details>
+<summary>-Appuyez sur "options" ,"SE invité" puis "Install Vmware tools"   </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7dca7095-05c7-4265-a334-f686bbeab25c">
+</details>
 <details>
 <summary>-Cliquez sur DVD Drive (D:) Vmware </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/06f23649-2f0e-4e3e-a142-508623cba8ef">
