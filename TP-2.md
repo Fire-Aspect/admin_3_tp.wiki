@@ -14,7 +14,7 @@
 ## Créer la VM  
 
 <details>
-<summary> -Cliquez sur  "Créer/enregistrer une VM"  </summary>
+<summary> -Cliquez sur  "Créer/Enregistrer une VM"  </summary>
 <br>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
 </details>
@@ -297,6 +297,60 @@ ajouter une capture pour l'installation de "VM tootls"
 
 ## Créer la VM client
 
+<details>
+<summary> -Cliquez sur  "Créer/Enregistrer une VM"  </summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/e67a0030-12fe-41f3-ba35-2e113049d478">
+</details>
+
+<details>
+<summary>-Appuyez sur "Créer une machine virtuelle"  + suivant :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/1594420b-5733-4afc-b73b-65409dd840f6">
+</details>
+
+
+<details>
+<summary>-Choisissez un nom à votre VM ex: "Windows_poste_client" +  "Windows" + (`Microsoft Windows Server 2022(64bits)`) + "suivant" :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c355f4f6-65d5-4496-9fb2-409a80d45ef7">
+</details>
+
+
+<details>
+<summary>-Sélectionnez la banque de données "Datastore" + suivant :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/d2755dd1-9f0a-40dc-94ef-9f993e538316">
+</details>
+
+
+<details>
+<summary>-Indiquez les configurations de la VM souhaitées ( ex :  2048Mo de RAM , 50Go de ROM)  et choisissez dans "provisionnement du disque"  l’option " A provisionnement dynamique"  :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f7e263f4-a7e7-4fdb-ade0-591fb4adfe35">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/0487bcf0-e830-435a-b36e-3f1702f6d1f5">
+</details>
+
+
+<details>
+<summary>-Dans  "lecteur de CD/DVD 1"  choisissez  "Fichier ISO banque de données"  puis  "parcourir"  pour indiquer l’emplacement de l’ISO  (disponible  dans le datastore ISO (fichier SERVER_EVAL_x64FRE_en-us.iso) +   "SELECTIONNER"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/49a6a97b-c6cb-40b4-bf99-c2dbc3b956a6">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/b39e48b6-d556-4e49-bafd-d67d41e10e74">
+</details>
+
+ 
+<details>
+<summary>-Vous voyez maintenant le résumé des configurations choisies, si tout est correct cliquez sur  "Terminer"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/8e4f7bbf-bb78-4d7e-999b-1c2b91584a60">
+</details>
+
+<details>
+<summary>-La VM s'affiche dans l'onglet "Machines virtuelles"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7686a650-3642-435b-9988-aca8170e6f3d">
+</details>
 
 
 <details>
