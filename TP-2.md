@@ -217,6 +217,27 @@ ajouter une capture pour l'installation de "VM tootls"
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7b5bad47-3ce4-4480-a4fe-33b7581ae42a">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/72b78377-f173-47c6-8b0a-db6beabd7332">
 </details>
+<details>
+<summary>-Le serveur va se redémarrer pour appliquer les changement</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/334a13a3-2087-4b53-bbfc-451cd9b7b642">
+</details>
+
+### Vérification de l'installation
+<details>
+<summary>-Vérifiez l’installation avec la commandes “dcdiag”</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/531a0002-4dc1-43f1-ac36-69a65402f474">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f87db77e-57df-486a-84f7-f79a6e2733b7">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/e0c929bb-6f82-4c97-a209-5330832f9026">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/6e4f0b3e-6ee0-429f-895e-ece8a296e3fd">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/d50fb8f2-d3db-4bcf-91b4-f410f320bba6">
+</details>
+<details>
+<summary>-Vérifiez aussi l’installation avec la commandes  “dcdiag /test:DNS”</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/5b813343-3f34-4792-8af1-b1c4fd925717">
+</details>
+
+
+
 # 3. Créer des VM 
 
 ## Créer la VM client
