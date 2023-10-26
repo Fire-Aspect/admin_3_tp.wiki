@@ -187,9 +187,36 @@ ajouter une capture pour l'installation de "VM tootls"
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/4bcac433-9539-4795-add4-a1bc24575a75">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/fbc5da69-da5b-4d7f-ab76-621d88539384">
 </details>
+<details>
+<summary>-Quand l'installation est terminée appuyer sur  "close"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ab5f11b3-3d62-469b-aeec-2c85d44381d5">
+</details>
 
+### Promouvoir votre serveur en tant que Domain Controller
+<details>
+<summary>-Cliquez sur le petit drapeau dans la barre en haut puis sur "Promote this server to a domain controller"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c74d2e0e-7aa5-442e-88e9-39edc035af1b">
+</details>
+<details>
+<summary>-Cochez l'option "Add a new forest" , spécifiez un nom (exemple "groupe32.lab") + "Next"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/047b84c2-727d-4a07-82e3-156f2c95ca5c">
+</details>
+<details>
+<summary>-Choisissez "Windows Server 2016" comme "Forest functional level" et "Domain functional level" + cochez "Domain Name System(DNS) server" et "Global Catalog(GC)"+ définissez un mot de passe pour le (DSRM) + "Next"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/bdc24b26-a602-4790-b595-847f370f6af5">
+</details>
 
-
+<details>
+<summary>-Ne Cochez pas l'option "Create Domain Delegation" + "Next" + "Next"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f66084b0-eef6-42c3-8acb-9d52f8512b5a">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/19a0cd76-e667-4251-80ed-78f2795fe645">
+</details>
+<details>
+<summary>-Laissez les chemins par défaut + "Next" + "Next" + "Install"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/eb118711-5344-479a-a608-edd2fa7d209e">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7b5bad47-3ce4-4480-a4fe-33b7581ae42a">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/72b78377-f173-47c6-8b0a-db6beabd7332">
+</details>
 # 3. Créer des VM 
 
 ## Créer la VM client
