@@ -99,6 +99,41 @@ ajouter une capture pour l'installation de "VM tootls"
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7a0c3e81-959a-4366-acae-5b5ccc07b210">
 </details>
 
+### changer le nom de la machine
+<details>
+<summary>-Pour changer le nom de la machine appuyer sur le nom qui est à côté de "computer name"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7d661b87-8a73-41ce-b49e-54447327350b">
+</details>
+
+<details>
+<summary>-Donnez un nom à votre  machine exemple: "Server321" + "ok"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/aeb07c0d-475c-44bf-8969-92b62efea798">
+</details>
+<details>
+<summary>-Le nom de la  machine a été changé avec succès </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ccc40446-fe81-4531-9b10-b6834a7973a9">
+</details>
+
+### changer le fuseau horaire
+<details>
+<summary>-Appuyez sur le texte qui est à côté de "time zone" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/e0696f21-b958-4b4c-82c9-3bc292474e02">
+</details>
+
+<details>
+<summary>-Cliquez sur  "change time zone" + choisissez votre fuseau horaire + "ok"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ebe98c7e-e709-4606-a861-c46f87ae4bb9">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/222cfc24-f090-4987-94b2-a63f2550ee12">
+<img src="">
+</details>
+
+<details>
+<summary>-Il est possible que l'heure ne soit pas bonne, si c'est le cas vous pouvez le changer manuellement en appuyant sur "change date and time" + défibissez l'heure + "ok" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f9e29cb6-1ebf-4e0c-8733-2fefe99d0d8d">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/963a9a3b-909d-457f-8dd5-7083c0215da5">
+</details>
 
 
 # 3. Créer des VM 
