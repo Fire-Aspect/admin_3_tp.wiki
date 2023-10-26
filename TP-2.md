@@ -74,7 +74,7 @@
 
 <details>
 <summary>-Appuyez sur "options" ,"SE invité" puis "Install Vmware tools"   </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7dca7095-05c7-4265-a334-f686bbeab25c">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/0a7d3478-8dc3-4c33-a120-1253fc0c2ab4">
 </details>
 <details>
 <summary>-Cliquez sur DVD Drive (D:) Vmware </summary>
