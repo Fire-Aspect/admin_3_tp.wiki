@@ -240,9 +240,64 @@ ajouter une capture pour l'installation de "VM tootls"
 
 # 3. Créer des VM 
 
+## Créer la VM de monitoring
+<details>
+<summary> -Cliquez sur  "Créer/Enregistrer une VM" (dans la section "Machines virtuelles") </summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/1b708b6a-af35-4a86-a35a-4a0fe05f2e36">
+</details>
+
+<details>
+<summary>-Appuyez sur "Créer une machine virtuelle"  + suivant :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/a04c0c62-f7ba-4c2f-878f-5e224228f1de">
+</details>
+
+
+<details>
+<summary>-Choisissez un nom à votre VM ex: "Ubuntu_monitoring" +  "Linux" + "Ununtu Linux(64bits)" + "suivant" :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7c7e3bbc-f2e9-4fe8-9369-2973294c9932">
+</details>
+
+
+<details>
+<summary>-Sélectionnez la banque de données "Datastore" + suivant :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/fcd153c4-0c0e-448b-8ca4-cb53fd959ce7">
+</details>
+
+
+<details>
+<summary>-Indiquez les configurations de la VM souhaitées ( ex :  2048Mo de RAM , 50Go de ROM)  et choisissez dans "provisionnement du disque"  l’option " A provisionnement dynamique"  :</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f54a0f62-cac6-4f7b-a165-88af5e4a487f">
+
+</details>
+
+
+<details>
+<summary>-Dans  "lecteur de CD/DVD 1"  choisissez  "Fichier ISO banque de données"  puis  "parcourir"  pour indiquer l’emplacement de l’ISO  (disponible  dans le datastore ISO (fichier ubuntu-22.04.3-live-server-amd-64.iso) +   "SELECTIONNER"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f254ddbb-a082-42ae-b097-0d4ccb5cdf2f">
+</details>
+
+ 
+<details>
+<summary>-Vous voyez maintenant le résumé des configurations choisies, si tout est correct cliquez sur  "Terminer"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/22f1d04a-9fe3-4db9-9555-3b7f1e21faf5">
+</details>
+
+<details>
+<summary>-La VM s'affiche dans l'onglet "Machines virtuelles"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/e67a0030-12fe-41f3-ba35-2e113049d478">
+</details>
+
 ## Créer la VM client
 
-## Créer la VM de monitoring
+
 
 <details>
 <summary>installer openvpn</summary>
