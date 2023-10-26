@@ -157,6 +157,10 @@ ajouter une capture pour l'installation de "VM tootls"
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/85001213-2fa8-48dc-8980-c6113aaa1160">
 </details>
 
+### Configuration des  "features" et des rôles que votre serveur va tenir
+Ajouter une capture ici
+
+
 
 
 # 3. Créer des VM 
