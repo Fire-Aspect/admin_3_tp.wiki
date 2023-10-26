@@ -69,6 +69,38 @@
 
 ## Configurer la VM en Windows Serveur
 
+première partie à faire après
+### Installetion de "VM tootls"
+ajouter une capture pour l'installation de "VM tootls"
+<details>
+<summary>-Cliquez sur DVD Drive (D:) Vmware </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/06f23649-2f0e-4e3e-a142-508623cba8ef">
+
+</details>
+
+<details>
+<summary>-Double cliquez sur "setup 64" pour l'exucuter + "suivant" + choisir l'option "typique" + suivant + "installer" + "terminer" + "oui" pour redémarrer la machine </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c3a6db6c-b2dc-4bda-94d1-3923fc364725">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/88c005e8-e99d-47a9-9ede-1ed00687889e">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/a126dc97-87e4-4db9-9b5c-f0e4ff574670">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/baafbe67-6144-4739-aac8-116ffe8adb8a">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/8b611ab5-7151-4158-a698-b321411e1294">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/5f8a1f8c-6173-4415-9724-62b322b74c01">
+</details>
+
+<details>
+<summary>-Cliquez sur "configure this local server"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7a0c3e81-959a-4366-acae-5b5ccc07b210">
+</details>
+
+
+
 # 3. Créer des VM 
 
 ## Créer la VM client
