@@ -144,6 +144,18 @@ ajouter une capture pour l'installation de "VM tootls"
 <summary>-Double cliquez sur  "Ethernet()" </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c126ae7b-f40c-415e-82fa-3503657549a5">
 </details>
+<details>
+<summary>-Double cliquez sur  "Internet Protocol Version 4 (TCP/IPv4)" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/a0237007-9e3f-4de1-8498-4ac5ec5d17d3">
+</details>
+<details>
+<summary>-cochez l'option  "Use the following IP address" + encodez l'adresse IP et le masque</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/eb58306c-e66d-47cc-ace7-4ff66b69d760">
+</details>
+<details>
+<summary>-cochez l'option  "Use the following DNS Server addresses" + encodez l'adresse IP du  serveur DNS + "ok"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/85001213-2fa8-48dc-8980-c6113aaa1160">
+</details>
 
 
 
