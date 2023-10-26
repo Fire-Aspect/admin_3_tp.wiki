@@ -125,7 +125,6 @@ ajouter une capture pour l'installation de "VM tootls"
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ebe98c7e-e709-4606-a861-c46f87ae4bb9">
 <br>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/222cfc24-f090-4987-94b2-a63f2550ee12">
-<img src="">
 </details>
 
 <details>
@@ -134,6 +133,18 @@ ajouter une capture pour l'installation de "VM tootls"
 <br>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/963a9a3b-909d-457f-8dd5-7083c0215da5">
 </details>
+
+
+### Attribuer une adresse IP au serveur
+<details>
+<summary>-Appuyez sur le texte qui est à côté de "Ethernet()" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/39df2bed-f931-4eb6-98a5-3ed6a621cdc9">
+</details>
+<details>
+<summary>-Double cliquez sur  "Ethernet()" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c126ae7b-f40c-415e-82fa-3503657549a5">
+</details>
+
 
 
 # 3. Créer des VM 
