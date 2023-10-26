@@ -158,8 +158,35 @@ ajouter une capture pour l'installation de "VM tootls"
 </details>
 
 ### Configuration des  "features" et des rôles que votre serveur va tenir
-Ajouter une capture ici
 
+
+<details>
+<summary>-"next" +"role-based or feature-based installation" + next + "select server from pool" + "server321" + next </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ebc8f146-2da2-4f23-80d7-908bdb0779e4">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/268862c5-3ba3-4319-ac56-55d8f71665d0">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/268862c5-3ba3-4319-ac56-55d8f71665d0">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7be1d69e-57a0-4eef-b8ed-cec531106161">
+</details>
+<details>
+<summary>-cochez la case "Active Directory Domain Service" + "Add features", puis "DHCP Server" + "Add features", et finalement "DNS Server" + "Add features"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f4cfd4ad-953c-481a-9acb-eb2c24b64f79">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/925ebc92-aa78-4f08-bd7f-1a7e4056cdc0">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/9be3ede5-181f-47d2-9330-9fb4b307131f">
+</details>
+<details>
+<summary>-Si "File and Storage Services" n'est pas cochée il faut la cocher + "next"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/40d5102b-fa77-426a-881a-a868bcee18b2">
+</details>
+<details>
+<summary>- "next" + "next" + "next" + "next" + "install"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f5b99f24-51f1-496a-a23f-2fc5b044b7b5">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c0cb2bb1-2ce8-49f1-9ea1-82d8b5343d36">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/b5e591d2-3649-4ac7-9adf-4a8e5171aac8">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/4bcac433-9539-4795-add4-a1bc24575a75">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/fbc5da69-da5b-4d7f-ab76-621d88539384">
+</details>
 
 
 
