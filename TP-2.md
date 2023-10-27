@@ -82,7 +82,7 @@ Configurer l'authentification CHAP avec comme nom 32 et le mot de passe donné.
 <details>
 <summary> Aller dans Stockage-> banques de données->Creer une nouvelle banque de donnée
 
-Selectioner le périphérique TrueNAS
+Selectioner le périphérique TrueNAS, le reste des paramètres reste par défaut
 </summary>
 <img src="https://user-images.githubusercontent.com/93054207/277146055-2d55e023-fd78-41ca-a690-c2104fed4b27.png">
 <img src="https://user-images.githubusercontent.com/93054207/277146066-3e537f7f-9c6c-4369-8fdb-4808a16a5ee5.png">
