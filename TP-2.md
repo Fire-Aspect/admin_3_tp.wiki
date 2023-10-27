@@ -148,6 +148,34 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/8548acc1-1232-492d-8ca1-ed5e0e49bec6">
 </details>
 
+<details>
+<summary> Démarrer la machine et séléctionner le menu "EFI VMWare Virtual SATA CDROM Drive </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/87414ee7-2b47-48e2-98b1-8c22ce882173">
+</details>
+
+<details>
+<summary> Commencer l'installation comme suit </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/8fd6a24c-53dd-4a35-984a-033dbbaf7377">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/3d52f8ef-5fd0-4984-a058-4aa43dbe6c17">
+<img src="https://user-images.githubusercontent.com/93054207/277903692-efd6e4a8-0c18-41c2-ae23-99760e557835.png">
+</details>
+
+<details>
+<summary> Selectionner le type d'installation "Custom" </summary>
+<img src="https://user-images.githubusercontent.com/93054207/277903812-d33240ad-6550-409a-99f2-70684596ba32.png">
+</details>
+
+<details>
+<summary> Installer l'OS sur le disque Drive 0 de 50Go </summary>
+<img src="https://user-images.githubusercontent.com/93054207/277904052-363af159-8500-41b6-b876-26e5b44fbcd6.png">
+</details>
+
+
+
+
+
+
+
 ## Configurer la VM en Windows Serveur
 
 
