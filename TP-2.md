@@ -9,9 +9,15 @@
 </details>
 
 <details>
-<summary> Se rendre sur  </summary>
+<summary> Se rendre sur le proxmox et s'y connecter avec les mêmes identifiants </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
 </details>
+
+<details>
+<summary> Démarrer la machine 4321  </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
+</details>
+
 
 
 ## Modifier l'hostname et l'iqn
