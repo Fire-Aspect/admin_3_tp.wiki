@@ -3,6 +3,11 @@
 
 ## Accès à l’ESXi
 
+<details>
+<summary> -Cliquez sur  "Créer/Enregistrer une VM"  </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
+</details>
+
 ## Modifier l'hostname et l'iqn
 
 ## Configuration réseau de l’ESXi
