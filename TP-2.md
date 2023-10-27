@@ -18,13 +18,77 @@
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
 </details>
 
+<details>
+<summary> Dans la console de la machine, entrer F2 pour acceder a son menu de configuration et modifier son adresse IP en 172.31.203.32  </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
+</details>
+
+<details>
+<summary> Se rendre sur l'url https://172.31.203.32/ pour acceder à l'interface ESXi  </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
+</details>
+
+<details>
+<summary> S'authentifier sur l'ESXi  </summary>
+</details>
+
 
 
 ## Modifier l'hostname et l'iqn
 
 ## Configuration réseau de l’ESXi
 
+<details>
+<summary> Cliquer sur mise en réseau -> VMs et modifier l'ID du vlan par 232   </summary>
+<img src="https://user-images.githubusercontent.com/93054207/275498907-53aa21e1-fe33-49f0-89c6-cda17b02c875.png">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/ce0ea02b-4750-4bb3-b0f0-39aa0e28c233">
+</details>
+
+<details>
+<summary> Toujours dans l'onglet mise en réseau, cliquer sur NIC VMkernel et modifier les paramètres de vmk2: 
+
+adresse IPv4: 10.0.3.32
+
+masque: 255.255.255.0  
+</summary>
+<img src="https://user-images.githubusercontent.com/93054207/275499823-7d4b5319-0445-4233-b3ea-1a95d2895db9.png">
+<img src="https://user-images.githubusercontent.com/93054207/275501340-9018f4c2-c2a6-427a-b40a-53fd40243a33.png">
+</details>
+
+
+
 ## Configuration du stockage distant
+
+<details>
+<summary> Se rendre dans stockage-> adaptateurs, cliquer sur vmhba64 et puis configuer iSCSI
+
+Configurer l'authentification CHAP avec comme nom 32 et le mot de passe donné.
+</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/4794805d-8f82-41f3-97b0-dd66feb8289f">
+</details>
+
+<details>
+<summary> Dans cibles dynamiques, ajouter une cible avec comme adresse 10.0.3.1</summary>
+<img src="https://user-images.githubusercontent.com/93054207/276939570-40079ff5-8a9d-4288-9085-dcddd500cd63.png">
+(Il est possible que les entrées dans cibles statique n'apparaissent pas directement)
+</details>
+
+
+<details>
+<summary> Si tout a bien fonctionné, ceci apparaitra dans Stockage->périphérique</summary>
+<img src="https://user-images.githubusercontent.com/93054207/277146026-2b1541ee-3593-4638-88c7-fc8daf3d646f.png">
+</details>
+
+<details>
+<summary> Aller dans Stockage-> banques de données->Creer une nouvelle banque de donnée
+
+Selectioner le périphérique TrueNAS
+</summary>
+<img src="https://user-images.githubusercontent.com/93054207/277146055-2d55e023-fd78-41ca-a690-c2104fed4b27.png">
+<img src="https://user-images.githubusercontent.com/93054207/277146066-3e537f7f-9c6c-4369-8fdb-4808a16a5ee5.png">
+</details>
+
+
 
 # 2. Installation d'un windows serveur
 
