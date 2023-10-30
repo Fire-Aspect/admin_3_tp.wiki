@@ -20,8 +20,13 @@
 
 <details>
 <summary> Dans la console de la machine, entrer F2 pour acceder a son menu de configuration et modifier son adresse IP en 172.31.203.32  </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/7a105653-ccec-4248-bb03-90d9bbb62306">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/e149c57c-3853-4541-93f3-80e7d5496232">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/25b206c1-a19a-401f-ae09-59245aae5ffe">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/32050bc7-d497-4422-8052-4ba9772323f0">
 </details>
+
+
 
 <details>
 <summary> Se rendre sur l'url https://172.31.203.32/ pour acceder à l'interface ESXi  </summary>
@@ -503,10 +508,6 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 </details>
 
 
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/7a105653-ccec-4248-bb03-90d9bbb62306)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/e149c57c-3853-4541-93f3-80e7d5496232)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/25b206c1-a19a-401f-ae09-59245aae5ffe)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/32050bc7-d497-4422-8052-4ba9772323f0)
 
 
 
