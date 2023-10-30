@@ -5,17 +5,17 @@
 
 <details>
 <summary> Se connecter au vpn avec son identifiant HE et le mot de passe donné  </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/3e3e52e5-b27d-4cc7-b477-861bc5aa9e8a">
 </details>
 
 <details>
-<summary> Se rendre sur le proxmox et s'y connecter avec les mêmes identifiants </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
+<summary> Se rendre sur https://hyp-03.lssystem.be/ et s'y connecter avec les mêmes identifiants </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/71766f21-1e54-46dc-9f70-21f827c43feb">
 </details>
 
 <details>
 <summary> Démarrer la machine 4321  </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/527732c8-6ba2-4d60-bb34-2ab8c52b6220">
 </details>
 
 <details>
