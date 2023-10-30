@@ -36,7 +36,10 @@
 
 ## Modifier l'hostname et l'iqn
 <details>
-<summary> Activer le service TSM-SSH puis se connecter en ssh au serveur. Dans la console, inscrire esxcli system hostname set --host=esx321
+<summary> Activer le service TSM-SSH puis se connecter en ssh au serveur. 
+
+Dans la console, inscrire esxcli system hostname set --host=esx321
+
 Si pas d'erreur, inscrire escli isci adapter set -A vmgba64 -n iqn.1998-01.com.vmware:esx321:1013172761:64 </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/cdf2b9b9-dd45-4f14-9ecd-7f179ea45b77">
 </details>
