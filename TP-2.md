@@ -30,7 +30,7 @@
 
 <details>
 <summary> Se rendre sur l'url https://172.31.203.32/ pour acceder à l'interface ESXi  </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c6cdee11-e1c2-4b7f-9f64-e8d31ab2d32e">
+<img src="https://user-images.githubusercontent.com/93054207/275498284-45813e1d-92c9-4128-80c0-de420f4c7696.png">
 </details>
 
 <details>
