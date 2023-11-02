@@ -489,9 +489,37 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c8396db4-9cbd-421a-9a79-391ea547f43d">
 </details>
 
+<details>
+<summary>-Entrez votre nom, le nom de votre machine, un nom d'utilisateur et un mot de passe + "continuer"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/252b7b8c-88c1-4c55-9817-8a0820d947df">
+</details>
 
+<details>
+<summary>-Attendez que l'installation se termine et redémarrez votre machine en appuyant sur  "Redémarrer maintenant"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/4caa93ab-0c36-4bea-8455-3001ce4629bf">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/404fece4-466b-4545-be28-9296c952f083">
+</details>
 
-
+<details>
+<summary>-Installez VMware tools en suivant les étapes suivantes: "actions" + "SE invité" + "Installer VMware Tools"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ed8e084b-bc1f-4cd5-87bf-325ecb9818bc">
+</details>
+<details>
+<summary>-Allez sur votre "gestionnaire de fichier" choisissez "VMware Tools"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/736bd83d-0603-4472-8282-5a747368649e">
+</details>
+<details>
+<summary>-Extrayez l'archive "VMwareTools-10.3.25-20206839.tar.gz" en appuyant sur "ouvrir avec gestionnaire d'archives" , une nouvelle fenêtre va apparaître, cliquez sur extraire et choisissez un endroit où l'extraire(dans notre cas nous avons choisi "téléchargements" </summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/0fc64396-5978-4cad-8854-dc5aa5de6f44">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/af5b5c06-c984-492f-aa24-358b8f32ec64">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/5c3feb65-716c-4f1a-bf2a-1f4d1d3fa497">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/bcd4db87-e09d-4fc3-be74-91b11d9c18e5">
+</details>
 
 ## Créer la VM client
 
