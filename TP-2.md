@@ -520,6 +520,14 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/5c3feb65-716c-4f1a-bf2a-1f4d1d3fa497">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/bcd4db87-e09d-4fc3-be74-91b11d9c18e5">
 </details>
+<details>
+<summary>-Ouvrer un terminal quand vous êtes dans le dossier "vmware-tools-distrib" (le résultat de l'extraction de l'archive), et tapez la commande " sudo ./vmware-install.py" + "yes" + "Enter" + "Enter" + "Enter"+ "Enter"+ "Enter"+ "Enter"+ "Enter" +"yes"+ "Enter"+ "yes"+ "yes" </summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/181e96d2-3656-4463-972c-d120a58cad47">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/b2f69b96-86c2-4a85-89ae-be58be98148f">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/b14476f6-1394-4f4b-a663-d302489af0a8">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/46203aed-a4a5-4b3e-a10f-449a947a59a2">
+</details>
 
 ## Créer la VM client
 
