@@ -152,7 +152,8 @@ TP3
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ae286189-b854-405d-a776-f5ebf0e70073)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/e32cee63-2b2d-4c22-93c2-0578862666bf)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/d31916da-e7c2-4c18-8b9b-8604779d64c8)
-
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/585f6817-b798-4629-9c2e-52ca847865ec)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/13ff1e36-17b6-4a31-a4b9-774d6db75b4d)
 
 
 
