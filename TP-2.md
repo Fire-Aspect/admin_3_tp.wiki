@@ -452,6 +452,34 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/e67a0030-12fe-41f3-ba35-2e113049d478">
 </details>
 
+<details>
+<summary>-Allumer la machine "ubuntu_monitoring" en appuyant sur "mettre sous tension</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/4580d81d-d14f-4f57-ad6e-74f4e67d800b">
+</details>
+
+<details>
+<summary>-Choisissez votre langue(exemple:français") et cliquez sur "Installer ubuntu"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/fa3ac5dc-029b-4261-9a28-e291b4c98b9a">
+</details>
+
+<details>
+<summary>-Choisissez votre disposition du clavier + "continuer"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ee8ca520-dc68-4ce2-8f80-4eee22b29c0b">
+</details>
+
+<details>
+<summary>-Cochez les options suivantes "Installation normale", "Télécharger les mises à jour pendant l'installation d'ubuntu"(si vous avez accès à internet) et "Installer un logiciel tiers pour le matériel graphique et Wi-Fi et des formats de média supplémentaires" + "continuer"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/84aaad57-92a2-425a-ad32-adc4386cd25a">
+</details>
+
+
+
+
+
 ## Créer la VM client
 
 <details>
