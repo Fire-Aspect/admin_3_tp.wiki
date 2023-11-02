@@ -476,6 +476,19 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/84aaad57-92a2-425a-ad32-adc4386cd25a">
 </details>
 
+<details>
+<summary>-Cochez l'option "Effacer le disque et installer Ubuntu" + "installer maintenant" + "continuer"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/73222f92-367d-48a2-aaf3-c12cdb92078d">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/8e041bd5-132b-430c-a380-345eec0a4178">
+</details>
+
+<details>
+<summary>-Indiquez votre "zone géographique" (exemple: "Bruxelles") + "continuer"</summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c8396db4-9cbd-421a-9a79-391ea547f43d">
+</details>
+
 
 
 
