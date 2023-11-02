@@ -522,28 +522,25 @@ Il s'agit de "conteneurs administratifs" dans une active directory. Elle regroup
 
 Une Group Policy object est un ensemble de règles et d'actions que l'on applique sur des machines, ce qui permet de rapidement et automatiquement configurer des postes utilisateurs par exemple. Cette configuration se fait sur deux niveau: niveau machine et niveau utilisateur.
 
-Une policy niveau machine permet de configurer Windows en lui-même
+Une policy niveau machine permet de configurer la machine Windows en elle-même. Les droits de l'utilisateurs, etc
 
-Une policy niveau utilisateur permet de configurer l'environnement de l'utilisateur
+Une policy niveau utilisateur permet de configurer l'environnement de l'utilisateur, comme imposer une image de fond d'écran sans que l'utilisateur puisse la modifier
 
-/////////////////////////////A être validé par l'équipe//////////////////
+Ces deux types de policy permettent d'homogénéiser un ensemble de machine qui doivent avoir le même rôle.
+L'un des avantages majeur se trouve lors de l'ajout d'une nouvelle machine et d'un nouvel utilisateur dans le réseau. Une GPO permet alors d'immédiatement configurer la machine a partir d'un ensemble de paramètre fournis, ce qui permet de rendre le poste opérationnel plus rapidement et de manière plus fiable. En cas de besoin, il est très simple de changer la configuration fournie, ce qui est appliqué via une GPO n'est pas irréversible.
+
 
 GPO = Group Policy Object(EN)= Une stratégie de groupe (FR)
 
-Une stratégie de groupe est un ensemble d'outils intégrés à Windows Server qui permet au service informatique de centraliser la gestion de l'environnement utilisateur et la configuration des machines grâce à l'application de politiques.
 
-Chaque stratégie dispose de ses propres paramètres, définis par l'administrateur système, et qui seront appliqués ensuite à des postes de travail, des serveurs ou des utilisateurs.
-Par exemple : nous pouvons décider de forcer une image de fond d'écran sur l'ensemble des machines du domaine Active Directory, sans que l'utilisateur puisse modifier l'image.
 
-Grâce aux stratégies de groupe, il est possible d'avoir une configuration homogène entre les différentes machines de votre parc informatique, mais aussi au niveau de l'environnement utilisateur. En effet, une stratégie de groupe peut servir à appliquer des paramètres sur Windows en lui-même, mais aussi à l'utilisateur directement (à son environnement, sa session), ou les deux.
 
-Appréciées par les services informatiques, les stratégies de groupe offrent la possibilité de gagner du temps lorsqu'il est utile de réaliser une modification sur un ensemble de postes. En effet, le nouveau paramétrage peut être spécifié dans une GPO et celle-ci appliqué sur les postes clients, ce qui est beaucoup plus efficace que de devoir passer sur tous les postes un par un. Elles sont également beaucoup plus flexibles, car en cas de besoin, il est très simple de changer la configuration, ce qui est appliqué via une GPO n'est pas irréversible.
+
+
 
 - 3 : Dans les User Groups, quelle est la différence entre un Security Group et un
 Distribution group? Quels sont les scopes possible d’un Security Group et à quoi
 correspond chaque scope?
-
-///////////////////////////////////A être validé par l'équipe///////////////
 
 Active Directory a deux types de groupes : 
 
