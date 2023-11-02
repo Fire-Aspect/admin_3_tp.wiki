@@ -158,6 +158,8 @@ TP3
 #poste client
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/2b8a6d02-8f52-4f5f-9e92-b1417ec2b7af)
 
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/356ddcd4-c1a5-4af5-a989-7a5a932326fd)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ed856a66-472e-489b-b283-55c54ba6f63a)
 
 
 
