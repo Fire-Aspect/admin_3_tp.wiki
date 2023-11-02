@@ -140,6 +140,10 @@ TP3
 
 
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/db346fa9-557e-4140-b63d-e30c47c59186)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7730798c-3e3e-4b05-9144-42f73883c119)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ce3c182b-dcad-4659-838c-8b0a1343980b)
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/24369ab3-d02b-43f6-963f-e16eca5ee403)
+
 
 
 
