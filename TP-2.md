@@ -435,7 +435,8 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 <details>
 <summary>-Dans  "lecteur de CD/DVD 1"  choisissez  "Fichier ISO banque de données"  puis  "parcourir"  pour indiquer l’emplacement de l’ISO  (disponible  dans le datastore ISO (fichier ubuntu-22.04.3-live-server-amd-64.iso) +   "SELECTIONNER"</summary>
 <br>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/f254ddbb-a082-42ae-b097-0d4ccb5cdf2f">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/a6b89ef3-e55e-4b1c-9d29-26c07f1619ca">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/42257411-d36e-4b99-bf47-3c2227e8695a">
 </details>
 
  
