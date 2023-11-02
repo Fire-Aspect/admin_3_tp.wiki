@@ -381,6 +381,22 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 # 3. Créer des VM 
 
 ## Créer la VM de monitoring
+
+<details>
+<summary> -Vu que l'iso de l'Ubuntu est sans GUI et qu'il y a des problèmes d'installation lors de l'utilisation de l'iso du CentOS dèjà existant dans la banque de données "ISO", on va mettre un nouvel ISO d'ubuntu dans le datastore "ISO", pour le faire : allez dans l'onglet "Stockage" puis "ISO" puis "Explorateur de banque de données", sélectionnez "ISO", ensuite "Télécharger" et spécifier l'ISO à "importer"("ubuntu-22.04.3-desktop-amd64.iso" accessible via <a href=# >ce lien</a>)  </summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/4cdd2e1a-8c1b-415a-991b-3adc3742db88">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/9ca50bc2-ebd4-45ce-a271-290f3c60b794">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/184c5142-2e97-405b-a0a9-489f5d9e0e91">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/092777a6-4038-40c9-a4ea-f750b45c628b">
+</details>
+
+<details>
+<summary> -Attendez que le chargement arrive à 100% pour passer à la suite sans problèmes </summary>
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/9165f7a0-294c-4de9-80f4-b4a75fb1675c">
+</details>
+
 <details>
 <summary> -Cliquez sur  "Créer/Enregistrer une VM" (dans la section "Machines virtuelles") </summary>
 <br>
