@@ -4,19 +4,32 @@
 ## Accès à l’ESXi
 
 <details>
-<summary> Se connecter au vpn avec son identifiant HE et le mot de passe donné  </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/3e3e52e5-b27d-4cc7-b477-861bc5aa9e8a">
+<summary>installer openvpn</summary>
 </details>
 
 <details>
-<summary> Se rendre sur https://hyp-03.lssystem.be/ et s'y connecter avec les mêmes identifiants </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/71766f21-1e54-46dc-9f70-21f827c43feb">
+<summary>dans la barre de taches, clic droit sur le logo et importer le fichier de config "students.ovpn"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/c449237a-7e69-4d9e-9de2-c169ed8ba5ec">
+</details>
+<details>
+<summary>Se connecter avec son identifiant ephec (HExxxxxx) et mot de passe donné par les profs</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/2cf87a65-0133-4c1b-b30f-106815407ca7">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/e9058dd7-4633-453c-a81f-35bce638c154">
 </details>
 
+
+
 <details>
-<summary> Démarrer la machine 4321  </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/527732c8-6ba2-4d60-bb34-2ab8c52b6220">
+<summary>Aller sur https://hyp-03.lssystem.be et se connecter avec les mêmes identifiants</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/7845ac2a-18de-4d7b-b90d-fbdc8fd7884b">
 </details>
+
+
+<details>
+<summary>Démarer la machine 4321 </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/b501f883-e174-4375-8dd8-e6a17d67da41">
+</details>
+
 
 <details>
 <summary> Dans la console de la machine, entrer F2 pour acceder a son menu de configuration et modifier son adresse IP en 172.31.203.32  </summary>
@@ -480,32 +493,7 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 </details>
 
 
-<details>
-<summary>installer openvpn</summary>
-</details>
 
-<details>
-<summary>dans la barre de taches, clic droit sur le logo et importer le fichier de config "students.ovpn"</summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/c449237a-7e69-4d9e-9de2-c169ed8ba5ec">
-</details>
-<details>
-<summary>Se connecter avec son identifiant ephec (HExxxxxx) et mot de passe donné par les profs</summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/2cf87a65-0133-4c1b-b30f-106815407ca7">
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/e9058dd7-4633-453c-a81f-35bce638c154">
-</details>
-
-
-
-<details>
-<summary>Aller sur https://hyp-03.lssystem.be et se connecter avec les mêmes identifiants</summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/7845ac2a-18de-4d7b-b90d-fbdc8fd7884b">
-</details>
-
-
-<details>
-<summary>Démarer la machine 4321 </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/b501f883-e174-4375-8dd8-e6a17d67da41">
-</details>
 
 
 
