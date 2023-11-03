@@ -4,7 +4,7 @@
 ## Accès à l’ESXi
 
 <details>
-<summary>Installez openvpn via <a href="https://openvpn.net/community-downloads/">le lien</a> , et choisissez un fichier en fonction de votre OS </summary>
+<summary>Installez openvpn via <a href="https://openvpn.net/community-downloads/" target="_blank">ce lien</a> , et choisissez un fichier en fonction de votre OS </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ab592e47-3afc-4604-ab1b-85dc6c6902a9">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c213db1e-929c-40dd-a440-b5031fbd58bc">
 
