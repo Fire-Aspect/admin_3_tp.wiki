@@ -283,8 +283,10 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/39df2bed-f931-4eb6-98a5-3ed6a621cdc9">
 </details>
 <details>
-<summary>-Double cliquez sur  "Ethernet()" </summary>
+<summary>-Faîtes un clic droit sur  "Ethernet()" puis cliquez sur "Properties"</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c126ae7b-f40c-415e-82fa-3503657549a5">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7a9fda70-be52-4142-9816-0be7c91cfbfa">
+
 </details>
 <details>
 <summary>-Double cliquez sur  "Internet Protocol Version 4 (TCP/IPv4)" </summary>
