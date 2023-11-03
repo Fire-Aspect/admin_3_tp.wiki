@@ -11,7 +11,7 @@
 </details>
 
 <details>
-<summary>dans la barre de taches, clic droit sur le logo et importer le fichier de config "students.ovpn"</summary>
+<summary>dans la barre de taches, clic droit sur le logo et importer le fichier de config "hyp03.ovpn" (téléchargeable via <a href="https://ephec-my.sharepoint.com/:u:/g/personal/he202066_students_ephec_be/Ecqs0IWOhIhDm3MMxR9Dzn4BMk8clex3E5Uvpp5Sfbvn9Q?e=JAjHDE" target="_blank"> ce lien</a> )</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/c449237a-7e69-4d9e-9de2-c169ed8ba5ec">
 </details>
 <details>
@@ -35,7 +35,7 @@
 
 
 <details>
-<summary> Dans la console de la machine, entrer F2 pour acceder a son menu de configuration et modifier son adresse IP en 172.31.203.32  </summary>
+<summary> Dans la console de la machine, entrer F2 pour accéder à son menu de configuration et modifier son adresse IP en 172.31.203.32  </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/7a105653-ccec-4248-bb03-90d9bbb62306">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/e149c57c-3853-4541-93f3-80e7d5496232">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/25b206c1-a19a-401f-ae09-59245aae5ffe">
@@ -57,11 +57,11 @@
 
 ## Modifier l'hostname et l'iqn
 <details>
-<summary> Activer le service TSM-SSH puis se connecter en ssh au serveur. 
+<summary> Activer le service **TSM-SSH** puis se connecter en ssh au serveur. 
 
-Dans la console, inscrire esxcli system hostname set --host=esx321
+Dans la console, inscrire `esxcli system hostname set --host=esx321`
 
-Si pas d'erreur, inscrire escli isci adapter set -A vmgba64 -n iqn.1998-01.com.vmware:esx321:1013172761:64 </summary>
+Si pas d'erreur, inscrire `escli isci adapter set -A vmgba64 -n iqn.1998-01.com.vmware:esx321:1013172761:64` </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/cdf2b9b9-dd45-4f14-9ecd-7f179ea45b77">
 </details>
 
@@ -209,21 +209,20 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 ## Configurer la VM en Windows Serveur
 
 
-### Installetion de "VM tools"
+### Installetion de "VMware tools"
 
 <details>
 <summary>-Appuyez sur "options" ,"SE invité" puis "Install Vmware tools"   </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/0a7d3478-8dc3-4c33-a120-1253fc0c2ab4">
 </details>
 <details>
-<summary>-Cliquez sur DVD Drive (D:) Vmware </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/06f23649-2f0e-4e3e-a142-508623cba8ef">
-
+<summary>-Cliquez sur "DVD Drive (D:) Vmware Tools" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c3a6db6c-b2dc-4bda-94d1-3923fc364725">
 </details>
 
 <details>
-<summary>-Double cliquez sur "setup 64" pour l'exucuter + "suivant" + choisir l'option "typique" + suivant + "installer" + "terminer" + "oui" pour redémarrer la machine </summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c3a6db6c-b2dc-4bda-94d1-3923fc364725">
+<summary>-Double cliquez sur "setup 64" pour l'exécuter + "suivant" + choisir l'option "typique" + suivant + "installer" + "terminer" + "oui" pour redémarrer la machine </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/06f23649-2f0e-4e3e-a142-508623cba8ef">
 <br>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/88c005e8-e99d-47a9-9ede-1ed00687889e">
 <br>
@@ -244,7 +243,7 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 
 ### changer le nom de la machine
 <details>
-<summary>-Pour changer le nom de la machine appuyer sur le nom qui est à côté de "computer name"</summary>
+<summary>-Pour changer le nom de la machine appuyez sur le nom qui est à côté de "computer name"</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/7d661b87-8a73-41ce-b49e-54447327350b">
 </details>
 
@@ -292,11 +291,11 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/a0237007-9e3f-4de1-8498-4ac5ec5d17d3">
 </details>
 <details>
-<summary>-cochez l'option  "Use the following IP address" + encodez l'adresse IP et le masque</summary>
+<summary>-cochez l'option  "Use the following IP address" + encodez l'adresse IP et le masque(dans notre cas : 172.31.232.1/24)</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/eb58306c-e66d-47cc-ace7-4ff66b69d760">
 </details>
 <details>
-<summary>-cochez l'option  "Use the following DNS Server addresses" + encodez l'adresse IP du  serveur DNS + "ok"</summary>
+<summary>-cochez l'option  "Use the following DNS Server addresses" + encodez l'adresse IP du  serveur DNS((dans notre cas : 172.31.232.1(notre serveur Windows) et 8.8.8.8 comme alternatif) + "ok"</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/85001213-2fa8-48dc-8980-c6113aaa1160">
 </details>
 
@@ -386,7 +385,7 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 ## Créer la VM de monitoring
 
 <details>
-<summary> -Vu que l'iso de l'Ubuntu est sans GUI et qu'il y a des problèmes d'installation lors de l'utilisation de l'iso du CentOS dèjà existant dans la banque de données "ISO", on va mettre un nouvel ISO d'ubuntu dans le datastore "ISO", pour le faire : allez dans l'onglet "Stockage" puis "ISO" puis "Explorateur de banque de données", sélectionnez "ISO", ensuite "Télécharger" et spécifier l'ISO à "importer"("ubuntu-22.04.3-desktop-amd64.iso" accessible via <a href=# >ce lien</a>)  </summary>
+<summary> -Vu que l'iso de l'Ubuntu est sans GUI et qu'il y a des problèmes d'installation lors de l'utilisation de l'iso du CentOS dèjà existant dans la banque de données "ISO", on va mettre un nouvel ISO d'ubuntu dans le datastore "ISO", pour le faire : allez dans l'onglet "Stockage" puis "ISO" puis "Explorateur de banque de données", sélectionnez "ISO", ensuite "Télécharger" et spécifier l'ISO à "importer"("ubuntu-22.04.3-desktop-amd64.iso" accessible via <a href="https://www.ubuntu-fr.org/download/" target="_blank" >ce lien</a>)  </summary>
 <br>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/4cdd2e1a-8c1b-415a-991b-3adc3742db88">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/9ca50bc2-ebd4-45ce-a271-290f3c60b794">
