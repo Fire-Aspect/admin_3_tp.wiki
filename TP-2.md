@@ -215,6 +215,12 @@ Selectioner le périphérique TrueNAS, le reste des paramètres reste par défau
 <summary>-Appuyez sur "options" ,"SE invité" puis "Install Vmware tools"   </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/0a7d3478-8dc3-4c33-a120-1253fc0c2ab4">
 </details>
+
+<details>
+<summary>-Il y a de fortes chances que ça marche pas quand vous voulez déverrouiller votre machine Windows(CTRL+ALT+DELETE), pour résoudre ce problème il faut changer la "console" par défaut en cliquant sur "root@172.31.203.32" + "paramètres" + "console" + "console par défaut" + "VMware Remote Console" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/96a37e26-d742-493b-bc23-5c81ec69b16d">
+</details>
+
 <details>
 <summary>-Cliquez sur "DVD Drive (D:) Vmware Tools" </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/c3a6db6c-b2dc-4bda-94d1-3923fc364725">
