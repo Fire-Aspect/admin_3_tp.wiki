@@ -1,5 +1,86 @@
 # Gestion de l'AD avec une console ADUC
 
+<details>
+<summary></summary>
+<img src="">
+</details>
+
+<details>
+<summary>Connectez-vous sur l'interface server manager du serveur windows</summary>
+<img src="https://user-images.githubusercontent.com/93054207/280001021-db346fa9-557e-4140-b63d-e30c47c59186.png">
+</details>
+
+<details>
+<summary>Dans "tools", selectionez "Active Directory Users and Computers", cette fenêtre est l'ADUC et est le principal outil de gestion de l'active directory</summary>
+<img src="https://user-images.githubusercontent.com/114408499/280001651-7730798c-3e3e-4b05-9144-42f73883c119.png">
+<img src="https://user-images.githubusercontent.com/114408499/280001846-ce3c182b-dcad-4659-838c-8b0a1343980b.png">
+</details>
+
+<details>
+<summary>Creer 3 nouvelles Organisational Units: OU_utilisateurs, OU_ordinateurs et OU_groupes</summary>
+<img src="https://user-images.githubusercontent.com/114408499/280002203-24369ab3-d02b-43f6-963f-e16eca5ee403.png">
+<img src="https://user-images.githubusercontent.com/114408499/280002420-de3e4100-2492-4146-bca4-0addcb7135b0.png">
+<img src="https://user-images.githubusercontent.com/114408499/280002740-cbcb3be3-eed3-45b3-90a5-bbec17ea51e2.png">
+</details>
+
+<details>
+<summary>Dans OU_utilisateurs, creer un nouvel User</summary>
+<img src="https://user-images.githubusercontent.com/114408499/280003298-e3a241db-46d6-44f5-9be8-c475e2b40a4d.png">
+<img src="https://user-images.githubusercontent.com/114408499/280003855-15b2dd45-c527-456c-8d60-2f758e6476a3.png">
+</details>
+
+<details>
+<summary>Dans OU_groupes, creer un nouveau groupe local "étudiant" de type sécurité</summary>
+<img src="https://user-images.githubusercontent.com/114408499/280004303-e32cee63-2b2d-4c22-93c2-0578862666bf.png">
+<img src="https://user-images.githubusercontent.com/114408499/280005880-d31916da-e7c2-4c18-8b9b-8604779d64c8.png">
+</details>
+
+<details>
+<summary>Dans OU_utilisateurs, clic droit sur l'utilisateur créé précédemment et ajoutez-le au groupe étudiant.
+
+Pour cela, assurez-vous que la case "Groups" est séléctionée dans le menu "object types"
+
+Inscrivez ensuite le nom du groupe auquel vous voulez ajouter l'utilisateur et cliquez sur "Check Names". Le nom sera souligné s'il à bien été reconnu comme un groupe existant.
+
+</summary>
+<img src="https://user-images.githubusercontent.com/114408499/280007062-4d0b261a-50da-4fd7-a5b6-48c8b0745b81.png">
+<img src="https://user-images.githubusercontent.com/114408499/280006864-13ff1e36-17b6-4a31-a4b9-774d6db75b4d.png">
+</details>
+
+
+<details>
+<summary>**Dans la machine client**: Configurez l'adresse IP statique et inscrivez la machine serveur comme serveur dns</summary>
+<img src="https://user-images.githubusercontent.com/114408499/280009346-2b8a6d02-8f52-4f5f-9e92-b1417ec2b7af.png">
+</details>
+
+<details>
+<summary>Il vous faudra changer le domaine de la machine client pour qu'elle soit reconnue par le serveur, pour cela:
+
+Accedez aux paramètres systèmes avancés
+
+Dans la fenètre "system properties", vous pouvez changer le nom et domaine de la machine
+
+</summary>
+<img src="https://user-images.githubusercontent.com/114408499/280018466-356ddcd4-c1a5-4af5-a989-7a5a932326fd.png">
+<img src="https://user-images.githubusercontent.com/114408499/280018573-ed856a66-472e-489b-b283-55c54ba6f63a.png">
+<img src="https://user-images.githubusercontent.com/114408499/280019314-ce92b5aa-5af4-4e01-88ce-f7bc168a7c10.png">
+</details>
+
+<details>
+<summary>Si tout a bien fonctionné, la machine apparaitra dans le dossier "Computers" de la console ADUC du serveur windows</summary>
+<img src="https://user-images.githubusercontent.com/114408499/280019404-4dc34f98-3063-4fdc-b37d-12a1e6d0bb7f.png">
+</details>
+
+<details>
+<summary>Vous pouvez alors la déplacer dans le dossier OU_ordinateurs</summary>
+<img src="https://user-images.githubusercontent.com/114408499/280020224-921e3fa5-668e-4bb5-80bd-453873232f78.png">
+</details>
+
+<details>
+<summary>Vous pouvez vérifier le bon fonctionnement de ces étapes en vous connectant sur la machine client avec les indentifiants et mdp de la machine serveur</summary>
+<img src="https://user-images.githubusercontent.com/114408499/280024657-06d36d84-cabb-4a5d-9682-72c19aea2aa7.png">
+</details>
+
 # Gestion de domaine
 
 # Scripting
