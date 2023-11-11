@@ -192,6 +192,7 @@ Gestion de domaine :
 
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/a982ea45-a6b5-491e-abab-63cc33e0ac8d)
 
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/63f87100-95b9-477a-bdf0-ac0895c8f7e8)
 
 
 
