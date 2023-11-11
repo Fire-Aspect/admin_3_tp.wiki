@@ -168,18 +168,8 @@ TP3
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/06d36d84-cabb-4a5d-9682-72c19aea2aa7)
 
 
-
-
-
-
-
-
-
-
-
-
-
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/02e6944a-e024-4369-b2d7-347af2a51dff)
+
 
 Gestion de domaine : 
 
