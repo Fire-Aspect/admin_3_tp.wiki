@@ -139,6 +139,16 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 
 # Scripting
 
+## 1.Création des  comptes utilisateurs Active Directory sur base d'un CSV
+
+Import-Module activedirectory
+$csvPath = "C:\Users\Administrator\Desktop\newUsers.csv"
+$users = Import-csv $csvPath
+foreach ($user in $users){
+    $uname = $user.userName
+
+}
+
 # Automatisation
 
 Dans cette partie nous allons créer une tâche automatisée sur votre serveur pour que le script de création des utilisateurs tourne automatiquement toutes les heures. 
