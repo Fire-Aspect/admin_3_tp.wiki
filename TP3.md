@@ -144,7 +144,13 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 Dans cette partie nous allons créer une tâche automatisée sur votre serveur pour que le script de création des utilisateurs tourne automatiquement toutes les heures. 
 
 <details>
-<summary>Cliquez sur "Tools" + "Group Policy Management" + "Group Policy Object" + clic droit sur "Default Domain Policy" et puis "edit"</summary>
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/27612be0-b4e8-417a-820b-6f8757aa34e9">
-<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/71f5cc1b-f5d6-4898-bb60-995afab059d9">
+<summary>Cherchez dans la barre de recherche "Task Scheduler" puis appuyez sur " Task Scheduler (Local)" et sur "Create Basic Task"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/c584c052-358d-4d11-b528-902f9f1e9124">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/37c5f76d-8c25-44d1-bce8-49eafe6e3254">
 </details>
+
+<details>
+<summary>Donnez un nom et une description de la tâche</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/6ea3a208-99b8-4dd1-b36c-a7c0db669077">
+</details>
+
