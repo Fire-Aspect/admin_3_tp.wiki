@@ -159,5 +159,15 @@ Dans cette partie nous allons créer une tâche automatisée sur votre serveur p
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/07d25ad7-b9de-4e73-96d4-85c441a2fa87">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/be682493-5710-420b-8459-7f49631245c5">
 </details>
+<details>
+<summary>Cochez l'option "start a program", dans "Program/script" entrez le chemin complet vers l'exe de powershell, et dans a case "Add arguments(optional) entrez le chemin vers le script entre guillemets + "next" + "finish"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/ba8dd6f4-1451-43e2-99fd-de158eb5de1f">
+</details>
+<details>
+<summary>Puis il faut faire un "edit" de la tâche et dans "advanced settings" il faut choisir "1 hour" dans "repeat task every " et "indefinitely" dans "for a duration of" + "ok"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/0ec57d19-a05f-47b5-bf0b-2f59a755ce72">
+</details>
+
+
 
 
