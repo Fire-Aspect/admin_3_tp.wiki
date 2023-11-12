@@ -174,7 +174,9 @@ foreach ($user in $users){
 
 
 Exemple du fichier CSV utilisé (newUsers.csv)
+
 userName,password,firstName,lastName,ou
+
 Johnny, nouveauMdp1!, Johnny, Hallyday, "OU=OU_utilisateurs, DC=groupe32, DC=lab"
 
 
@@ -226,10 +228,18 @@ foreach ($user in $users) {
 
 
 Exemple du fichier CSV utilisé (qu'on passe comme paramètre lors de l'exécution du script:
+
 userName
 Johnny
 
-## 3.
+## 3. Débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné
+Import-Module activedirectory
+$uname = Read-Host "Nom à débloquer"
+Unlock-ADAccount -Identity $uname
+
+## 4.
+
+
 # Automatisation
 
 Dans cette partie nous allons créer une tâche automatisée sur votre serveur pour que le script de création des utilisateurs tourne automatiquement toutes les heures. 
