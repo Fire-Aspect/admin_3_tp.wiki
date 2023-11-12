@@ -82,10 +82,48 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 </details>
 
 # Gestion de domaine
+## mettre en place une stratégie unifiée pour les paramètres NTP:
 <details>
-<summary>pour mettre en place une stratégie unifiée pour les paramètres NTP: il faut cliquer sur "Tools" + "Group Policy Management" + "Group Policy Object" + clic droit sur "Default Domain Policy" et puis "edit"</summary>
+<summary>Cliquez sur "Tools" + "Group Policy Management" + "Group Policy Object" + clic droit sur "Default Domain Policy" et puis "edit"</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/27612be0-b4e8-417a-820b-6f8757aa34e9">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/71f5cc1b-f5d6-4898-bb60-995afab059d9">
 </details>
+
+<details>
+<summary>Cliquez sur  le dossier  "Windows Time Service" et puis "Time provider" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/022639fa-2025-4754-8281-a1a0cdd43098">
+</details>
+
+<details>
+<summary>Appuyez sur "Enable Windows NTP Client" puis sur "Enabled" + "apply" + "ok" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/022639fa-2025-4754-8281-a1a0cdd43098">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/94ca293f-509f-4e83-874d-a4c2a62326d6">
+</details>
+
+<details>
+<summary>Appuyez sur "Enable Windows NTP Server" puis sur "Enabled" +  "apply" + "ok" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/022639fa-2025-4754-8281-a1a0cdd43098">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/c2f06da5-3e65-434f-84f1-4c57436b7372">
+</details>
+
+<details>
+<summary>Appuyez sur "Configure  Windows NTP client" puis sur "Enabled" +  "apply" + "ok" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/022639fa-2025-4754-8281-a1a0cdd43098">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/b192fa71-e574-411b-9ec1-f97e5b0431f9">
+</details>
+
+## mettre en place une politique de complexité de mots de passe
+<details>
+<summary>Cliquez sur "Tools" + "Group Policy Management" + "Group Policy Object" + clic droit sur "Default Domain Policy" et puis "edit"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/27612be0-b4e8-417a-820b-6f8757aa34e9">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/71f5cc1b-f5d6-4898-bb60-995afab059d9">
+</details>
+
+<details>
+<summary>choisissez "Password Policy" qui se trouve dans "Computer configuration" > "Policies" > "Windows settings" > "Security settings" > "Account policies"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/05ed7754-0814-4178-9ff1-64e0ab39df99">
+</details>
+
+
 
 # Scripting
