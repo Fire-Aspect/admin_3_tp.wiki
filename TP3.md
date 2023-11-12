@@ -123,6 +123,12 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 <summary>choisissez "Password Policy" qui se trouve dans "Computer configuration" > "Policies" > "Windows settings" > "Security settings" > "Account policies"</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/05ed7754-0814-4178-9ff1-64e0ab39df99">
 </details>
+<details>
+<summary>Puis nous pouvons changer beaucoup de règles, par exemple la longueur minimale du mot de passe qu'on va la définir à 9 caractères: pour cela il faut cliquer sur "Minimum Password Length" , choisir 9 et cliquer sur "apply" + "ok" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/05ed7754-0814-4178-9ff1-64e0ab39df99">
+<br>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/761ffbb8-19c9-433e-879d-11b87809fc26">
+</details>
 
 
 
