@@ -150,7 +150,14 @@ Dans cette partie nous allons créer une tâche automatisée sur votre serveur p
 </details>
 
 <details>
-<summary>Donnez un nom et une description de la tâche</summary>
+<summary>Donnez un nom et une description de la tâche + "next"</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/6ea3a208-99b8-4dd1-b36c-a7c0db669077">
 </details>
+
+<details>
+<summary>Choisissez l'option "Daily" + "next" + la date d'aujourd'hui dans le champs "Start", "00:00:00" comme heure et "recur every 1 day" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/07d25ad7-b9de-4e73-96d4-85c441a2fa87">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/be682493-5710-420b-8459-7f49631245c5">
+</details>
+
 
