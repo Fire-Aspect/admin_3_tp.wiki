@@ -179,8 +179,57 @@ Johnny, nouveauMdp1!, Johnny, Hallyday, "OU=OU_utilisateurs, DC=groupe32, DC=lab
 
 
 ## 2.Désactivation des comptes utilisateurs AD sur base d'un CSV
+Import-Module ActiveDirectory
+
+if ($args.Count -eq 0) {
+    Write-Host "Veuillez fournir le chemin du fichier CSV en tant qu'argument."
+    exit 1
+}
+
+$csvFilePath = $args[0]
+if (-not (Test-Path $csvFilePath)) {
+    Write-Host "Le fichier CSV '$csvFilePath' n'existe pas."
+    exit 1
+}
 
 
+try {
+    $users = Import-Csv $csvFilePath
+} catch {
+    Write-Host "Erreur lors de la lecture du fichier CSV : $_"
+    exit 1
+}
+
+
+foreach ($user in $users) {
+    $uname = $user.userName
+
+    try {
+        $existingUser = Get-ADUser -Filter {SamAccountName -eq $uname} -ErrorAction Stop
+    } catch {
+        Write-Host "Erreur lors de la recherche du compte utilisateur '$uname' : $_"
+        continue  
+    }
+
+    if (-not $existingUser.Enabled) {
+        Write-Host "Le compte utilisateur '$uname' est déjà désactivé."
+        continue  # Passer au prochain utilisateur
+    }
+
+    try {
+        Disable-ADAccount -Identity $uname -ErrorAction Stop
+        Write-Host "Le compte utilisateur '$uname' a été désactivé avec succès."
+    } catch {
+        Write-Host "Erreur lors de la désactivation du compte utilisateur '$uname' : $_"
+    }
+}
+
+
+Exemple du fichier CSV utilisé (qu'on passe comme paramètre lors de l'exécution du script:
+userName
+Johnny
+
+## 3.
 # Automatisation
 
 Dans cette partie nous allons créer une tâche automatisée sur votre serveur pour que le script de création des utilisateurs tourne automatiquement toutes les heures. 
