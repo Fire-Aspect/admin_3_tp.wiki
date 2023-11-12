@@ -82,5 +82,10 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 </details>
 
 # Gestion de domaine
+<details>
+<summary>pour mettre en place une stratégie unifiée pour les paramètres NTP: il faut cliquer sur "Tools" + "Group Policy Management" + "Group Policy Object" + clic droit sur "Default Domain Policy" et puis "edit"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/27612be0-b4e8-417a-820b-6f8757aa34e9">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/71f5cc1b-f5d6-4898-bb60-995afab059d9">
+</details>
 
 # Scripting
