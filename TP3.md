@@ -164,12 +164,22 @@ foreach ($user in $users){
             -Enabled $True `
             -DisplayName "$lname, $fname" `
             -Path $OU
-            -AccountPassword (convertto-securestring 
+            -AccountPassword (convertto-securestring $password -AsPlainText -Force) `
+            -ChangePasswordAtLogon $false `
+            -PasswordNeverExpire $True `
 
+    }
 }
- 
 
-}
+
+
+Exemple du fichier CSV utilisé (newUsers.csv)
+userName,password,firstName,lastName,ou
+Johnny, nouveauMdp1!, Johnny, Hallyday, "OU=OU_utilisateurs, DC=groupe32, DC=lab"
+
+
+## 2.Désactivation des comptes utilisateurs AD sur base d'un CSV
+
 
 # Automatisation
 
