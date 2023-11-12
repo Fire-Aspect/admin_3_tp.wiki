@@ -129,7 +129,22 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 <br>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/761ffbb8-19c9-433e-879d-11b87809fc26">
 </details>
+<details>
+<summary>Exécutez la commande : `gpupdate /force`  pour forcer la mise à jour des GPO sur le serveur </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/a982ea45-a6b5-491e-abab-63cc33e0ac8d">
+</details>
+
 
 
 
 # Scripting
+
+# Automatisation
+
+Dans cette partie nous allons créer une tâche automatisée sur votre serveur pour que le script de création des utilisateurs tourne automatiquement toutes les heures. 
+
+<details>
+<summary>Cliquez sur "Tools" + "Group Policy Management" + "Group Policy Object" + clic droit sur "Default Domain Policy" et puis "edit"</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/27612be0-b4e8-417a-820b-6f8757aa34e9">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/71f5cc1b-f5d6-4898-bb60-995afab059d9">
+</details>
