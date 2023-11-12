@@ -141,11 +141,33 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 
 ## 1.Création des  comptes utilisateurs Active Directory sur base d'un CSV
 
-Import-Module activedirectory
-$csvPath = "C:\Users\Administrator\Desktop\newUsers.csv"
-$users = Import-csv $csvPath
-foreach ($user in $users){
-    $uname = $user.userName
+Import-Module activedirectory <br>
+$csvPath = "C:\Users\Administrator\Desktop\newUsers.csv" <br>
+$users = Import-csv $csvPath <br>
+foreach ($user in $users){ 
+
+    $uname = $user.userName 
+    $password = $user.password 
+    $fname = $user.firstName 
+    $lname = $user.lastName 
+    $OU = $user.ou 
+    if (Get-ADUser -F {SamAccountName -eq $uname}){
+        Write-Warning "A user account with uname $uname already exists"
+    }
+    else {
+        New-ADUser `
+            -Name "$fname $lname" `
+            -SamAccountName $uname `
+            -UserPrincipalName "$uname@groupe32.lab" `
+            -GivenName $fname `
+            -Surname $lname `
+            -Enabled $True `
+            -DisplayName "$lname, $fname" `
+            -Path $OU
+            -AccountPassword (convertto-securestring 
+
+}
+ 
 
 }
 
