@@ -214,5 +214,8 @@ Gestion de domaine :
 
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93075494/0ec57d19-a05f-47b5-bf0b-2f59a755ce72)
 
+![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/9b875e09-da43-476c-81e3-2b00b6e26144)
+
+
 
 
