@@ -49,7 +49,7 @@ Inscrivez ensuite le nom du groupe auquel vous voulez ajouter l'utilisateur et c
 
 
 <details>
-<summary>**Dans la machine client**: Configurez l'adresse IP statique et inscrivez la machine serveur comme serveur dns</summary>
+<summary> **Dans la machine client** : Configurez l'adresse IP statique et inscrivez la machine serveur comme serveur dns</summary>
 <img src="https://user-images.githubusercontent.com/114408499/280009346-2b8a6d02-8f52-4f5f-9e92-b1417ec2b7af.png">
 </details>
 
