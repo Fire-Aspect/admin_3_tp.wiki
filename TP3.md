@@ -254,11 +254,26 @@ userName
 Johnny
 
 ## 3. Débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné
-Import-Module activedirectory
+Import-Module ActiveDirectory
 
 $uname = Read-Host "Nom à débloquer"
 
-Unlock-ADAccount -Identity $uname
+function Handle-Error {
+    param(
+        [string]$errorMessage
+    )
+    Write-Host "Erreur : $errorMessage" -ForegroundColor Red
+}
+
+try {
+    Unlock-ADAccount -Identity $uname -ErrorAction Stop
+    Write-Host "Le compte $uname a été débloqué avec succès." -ForegroundColor Green
+}
+catch {
+    Handle-Error "Une erreur s'est produite : $_"
+}
+
+
 
 ## 4.Modification  des informations sur des comptes utilisateur AD sur base d'un CSV
 
