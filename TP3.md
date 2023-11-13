@@ -141,6 +141,8 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 
 ## 1.Création des  comptes utilisateurs Active Directory sur base d'un CSV
 
+```
+
 Import-Module activedirectory <br>
 $csvPath = "C:\Users\Administrator\Desktop\newUsers.csv" <br>
 $users = Import-csv $csvPath <br>
@@ -171,16 +173,19 @@ foreach ($user in $users){
     }
 }
 
-
+```
 
 Exemple du fichier CSV utilisé (newUsers.csv)
 
+```
 userName,password,firstName,lastName,ou
 
 Johnny, nouveauMdp1!, Johnny, Hallyday, "OU=OU_utilisateurs, DC=groupe32, DC=lab"
-
+```
 
 ## 2.Désactivation des comptes utilisateurs AD sur base d'un CSV
+
+```
 
 Import-Module ActiveDirectory
 
@@ -247,13 +252,14 @@ foreach ($user in $users) {
     }
 }
 
-
+```
 Exemple du fichier CSV utilisé (qu'on passe comme paramètre lors de l'exécution du script:
-
+```
 userName
 Johnny
-
+```
 ## 3. Débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné
+```
 Import-Module ActiveDirectory
 
 $uname = Read-Host "Nom à débloquer"
@@ -273,10 +279,11 @@ catch {
     Handle-Error "Une erreur s'est produite : $_"
 }
 
-
+```
 
 ## 4.Modification  des informations sur des comptes utilisateur AD sur base d'un CSV
 
+```
 Import-Module ActiveDirectory
 
 $users = Import-csv $args[0]
@@ -289,13 +296,13 @@ foreach ($user in $users){
 
 } 
 
-
+```
 Exemple du fichier CSV utilisé (qu'on passe comme paramètre lors de l'exécution du script:
-
+```
 userName, property, newValue
 
 Johnny, GiverName, David
-
+```
 
 # Automatisation
 
