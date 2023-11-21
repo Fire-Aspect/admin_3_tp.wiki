@@ -11,7 +11,7 @@
 </details>
 
 <details>
-<summary>dans la barre de taches, clic droit sur le logo et importer le fichier de config "hyp03.ovpn" (téléchargeable via <a href="https://ephec-my.sharepoint.com/:u:/g/personal/he202066_students_ephec_be/Ecqs0IWOhIhDm3MMxR9Dzn4BMk8clex3E5Uvpp5Sfbvn9Q?e=JAjHDE" target="_blank"> ce lien</a> )</summary>
+<summary>dans la barre de taches, clic droit sur le logo et importer le fichier de config "hyp03.ovpn"  ce lien</a> )</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/c449237a-7e69-4d9e-9de2-c169ed8ba5ec">
 </details>
 <details>
