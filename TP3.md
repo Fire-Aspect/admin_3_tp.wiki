@@ -304,6 +304,20 @@ userName, property, newValue
 Johnny, GiverName, David
 ```
 
+Remarque: parmi les valeurs que "property" (dans le fichier CSV)  peut prendre nous citions:
+
+`GivenName`: Prénom de l'utilisateur. <br>
+`Surname`: Nom de famille de l'utilisateur.<br>
+`Title`: Titre de l'utilisateur.<br>
+`Department`: Département auquel l'utilisateur est associé.<br>
+`Manager`: Gestionnaire de l'utilisateur.<br>
+`Description`: Description de l'utilisateur.<br>
+`Office`: Bureau de l'utilisateur.<br>
+`EmailAddress`: Adresse e-mail de l'utilisateur.<br>
+`Enabled`: Statut d'activation de l'utilisateur (true/false).<br>
+`AccountExpirationDate`: Date d'expiration du compte de l'utilisateur.<br>
+`PasswordNeverExpires`: Indique si le mot de passe de l'utilisateur expire (true/false).<br>
+`UserPrincipalName`: Nom d'utilisateur principal de l'utilisateur. <br>
 # Automatisation
 
 Dans cette partie nous allons créer une tâche automatisée sur votre serveur pour que le script de création des utilisateurs tourne automatiquement toutes les heures. 
