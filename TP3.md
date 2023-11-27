@@ -82,6 +82,29 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 </details>
 
 # Gestion de domaine
+
+
+## Controle a distance
+
+<details>
+<summary>Allez dans les option système et passer remote desktop en "on" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/05b9d350-dd90-4878-8a76-4dd86a90e618">
+</details>
+
+<details>
+<summary> Dans la recherche Windows, entrez "gpedit.msc" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/af3dea46-f469-423e-be0f-2e8c1945e342">
+</details>
+
+<details>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/85269b0a-d8a3-4aa0-b9b8-15f141528449">
+<summary> Allez dans computer Configuration->Administrative Template->Windows component-> Remote Desktop Services->Remote Destop Session Host->Connections-> puis faites un clic droit->edit sur Allow users to connect remotely by using Remote Desktop Services et passez le à "enable" </summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/ee974704-70f1-4fe2-b024-4d9a2f4ca22a">
+</details>
+
+
+
+
 ## mettre en place une stratégie unifiée pour les paramètres NTP:
 <details>
 <summary>Cliquez sur "Tools" + "Group Policy Management" + "Group Policy Object" + clic droit sur "Default Domain Policy" et puis "edit"</summary>
