@@ -222,74 +222,58 @@ Pour exécuter ce script il faut se déplacer au répertoire où se trouve le sc
 Import-Module ActiveDirectory
 
 if ($args.Count -eq 0) {
-
     Write-Host "Veuillez fournir le chemin du fichier CSV en tant qu'argument."
-
     exit 1
 }
 
 $csvFilePath = $args[0]
 
 if (-not (Test-Path $csvFilePath)) {
-
     Write-Host "Le fichier CSV '$csvFilePath' n'existe pas."
-
     exit 1
 }
 
+# Ajouter une validation supplémentaire du fichier CSV ici si nécessaire
 
 try {
-
     $users = Import-Csv $csvFilePath
-
 } catch {
-
-    Write-Host "Erreur lors de la lecture du fichier CSV : $_"
-
+    Write-Host "Erreur lors de la lecture du fichier CSV : $($_.Exception.Message)"
     exit 1
 }
 
-
 foreach ($user in $users) {
-
     $uname = $user.userName
 
     try {
-
         $existingUser = Get-ADUser -Filter {SamAccountName -eq $uname} -ErrorAction Stop
-
     } catch {
-
-        Write-Host "Erreur lors de la recherche du compte utilisateur '$uname' : $_"
-
-        continue  
+        Write-Host "Erreur lors de la recherche du compte utilisateur '$uname' : $($_.Exception.Message)"
+        continue
     }
 
     if (-not $existingUser.Enabled) {
-
         Write-Host "Le compte utilisateur '$uname' est déjà désactivé."
-
         continue  # Passer au prochain utilisateur
     }
 
     try {
-
         Disable-ADAccount -Identity $uname -ErrorAction Stop
-
         Write-Host "Le compte utilisateur '$uname' a été désactivé avec succès."
-
     } catch {
-
-        Write-Host "Erreur lors de la désactivation du compte utilisateur '$uname' : $_"
+        Write-Host "Erreur lors de la désactivation du compte utilisateur '$uname' : $($_.Exception.Message)"
     }
 }
 
+
 ```
-Exemple du fichier CSV utilisé (qu'on passe comme paramètre lors de l'exécution du script:
+Exemple du fichier CSV utilisé (qu'on passe comme paramètre lors de l'exécution du script):
 ```
 userName
 Johnny
 ```
+
+Pour exécuter ce script: il faut se déplacer au répertoire où se trouve le script avec la commande `cd` par exemple `cd C:\Users\Administrator\Desktop` et puis exécuter le script en utilisant la commande `.\script2.ps1 disableUsers.csv`. (on passe le fichier CSV en paramètre)
 ## 3. Débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné
 ```
 Import-Module ActiveDirectory
