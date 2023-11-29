@@ -173,18 +173,19 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 
 ```
 
-Import-Module activedirectory <br>
-$csvPath = "C:\Users\Administrator\Desktop\newUsers.csv" <br>
-$users = Import-csv $csvPath <br>
-foreach ($user in $users){ 
+Import-Module activedirectory
+$csvPath = "C:\Users\Administrator\Desktop\newUsers.csv"
+$users = Import-csv $csvPath
 
+foreach ($user in $users) { 
     $uname = $user.userName 
     $password = $user.password 
     $fname = $user.firstName 
     $lname = $user.lastName 
     $OU = $user.ou 
-    if (Get-ADUser -F {SamAccountName -eq $uname}){
-        Write-Warning "A user account with uname $uname already exists"
+
+    if (Get-ADUser -Filter {SamAccountName -eq $uname}) {
+        Write-Warning "A user account with username $uname already exists"
     }
     else {
         New-ADUser `
@@ -195,13 +196,13 @@ foreach ($user in $users){
             -Surname $lname `
             -Enabled $True `
             -DisplayName "$lname, $fname" `
-            -Path $OU
-            -AccountPassword (convertto-securestring $password -AsPlainText -Force) `
+            -Path $OU `
+            -AccountPassword (ConvertTo-SecureString $password -AsPlainText -Force) `
             -ChangePasswordAtLogon $false `
-            -PasswordNeverExpire $True `
-
+            -PasswordNeverExpire $True
     }
 }
+
 
 ```
 
