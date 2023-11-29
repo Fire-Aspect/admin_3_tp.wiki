@@ -323,6 +323,8 @@ userName, property, newValue
 Johnny, GiverName, David
 ```
 
+Pour exécuter ce script: il faut se déplacer au répertoire où se trouve le script avec la commande cd par exemple cd C:\Users\Administrator\Desktop et puis exécuter le script en utilisant la commande .\script4.ps1 modifyInfoUsers.csv. (on passe le fichier CSV en paramètre)
+
 Remarque: parmi les valeurs que "property" (dans le fichier CSV)  peut prendre nous citions:
 
 `GivenName`: Prénom de l'utilisateur. <br>
