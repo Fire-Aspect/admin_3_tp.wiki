@@ -292,10 +292,13 @@ try {
     Write-Host "Le compte $uname a été débloqué avec succès." -ForegroundColor Green
 }
 catch {
-    Handle-Error "Une erreur s'est produite : $_"
+    $errorDetails = $_.Exception.Message
+    Handle-Error "Une erreur s'est produite : $errorDetails"
 }
 
+
 ```
+Pour exécuter ce script il faut se déplacer au répertoire où se trouve le script avec la commande `cd` par exemple `cd C:\Users\Administrator\Desktop` et puis exécuter le script en utilisant la commande `.\script3.ps1`. Le script va demander un nom d'utilisateur à débloquer, on écrit le nom et  on appuie sur `Enter`
 
 ## 4.Modification  des informations sur des comptes utilisateur AD sur base d'un CSV
 
