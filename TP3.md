@@ -110,11 +110,11 @@ Dans la fenètre "system properties", vous pouvez changer le nom et domaine de l
 </details>
 
 <details>
-<summary> Pour tester si ça va marche, vous cherchez sur votre machine physique le prgramme "Connexion bureau à distance", vous le lancez, vous entrez l'adresse IP de la machine que vous voulez y vous connecter et le nom d'utilisateur + "Connexion" , vous entrez le mot de passe, s'il y a un problème de certificat vous appuyez sur "Non" pour continuer et puis vous êtes connecté avec succès  </summary>
+<summary> Pour tester si ça  marche, vous cherchez sur votre machine physique le programme "Connexion bureau à distance", vous le lancez, vous entrez l'adresse IP de la machine que vous voulez y vous connecter et le nom d'utilisateur + "Connexion" , vous entrez le mot de passe, s'il y a un problème de certificat vous appuyez sur "Non" pour continuer et puis normalement vous êtes connecté avec succès  </summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/a125855d-c63c-4129-b06c-5f743a5a8c19">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/dcf63d84-7d7d-47ed-a843-adefe9ca2742">
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/23ff13be-fdfc-488a-a14d-a201ce1dde32">
-<img src="">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/114408499/1925336c-1b72-484f-9269-8d74d3d3b855">
 </details>
 
 
