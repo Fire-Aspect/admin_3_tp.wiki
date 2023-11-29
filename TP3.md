@@ -213,6 +213,7 @@ userName,password,firstName,lastName,ou
 
 Johnny, nouveauMdp1!, Johnny, Hallyday, "OU=OU_utilisateurs, DC=groupe32, DC=lab"
 ```
+Pour exécuter ce script il faut se déplacer au répertoire où se trouve le script avec la commande `cd` par exemple `cd C:\Users\Administrator\Desktop` et puis exécuter le script en utilisant la commande `.\script1.ps1`. Si ça ne marche pas exécutez la commande suivante `Set-ExecutionPolicy RemoteSigned` pour configurer la politique d'exécution pour les scripts.
 
 ## 2.Désactivation des comptes utilisateurs AD sur base d'un CSV
 
