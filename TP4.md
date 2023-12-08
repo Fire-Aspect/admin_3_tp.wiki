@@ -1,3 +1,10 @@
+# 1)File sharing
+# 2)Exécution automatique du script
+# 3)Aller plus loin
+
+
+
+
 début tp4
 
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/77dd82e2-c6e5-4ec8-bd88-8933a14e4d2d)
