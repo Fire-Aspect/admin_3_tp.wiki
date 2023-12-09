@@ -1,14 +1,33 @@
 # 1)File sharing
 
-creer le dossier à être partagé
+<details>
+<summary>creer le dossier à être partagé</summary>
+<img src="">
+</details>
 
-Dans le server manager, selectionner "file and storage devices", puis "Shares". Dans cette fenetre, faire un clic droit->create new share
 
-Options de création: Quick, Selectionner le chemin du dossier à partager, puis donner un nom au partage
+<details>
+<summary>Dans le server manager, selectionner "file and storage devices", puis "Shares". Dans cette fenetre, faire un clic droit->create new share</summary>
+<img src="">
+</details>
 
-Pour les permissions, sélectionner tout sauf full control, car il faut que les utilisateurs puissent modifier les fichiers
 
-Pour déterminer les utilisateurs autorisés, cliquer sur "Select a principal" et entrer le nom du groupe qui aura acces
+<details>
+<summary>Options de création: Quick, Selectionner le chemin du dossier à partager, puis donner un nom au partage</summary>
+<img src="">
+</details>
+
+<details>
+<summary>Pour les permissions, sélectionner tout sauf full control, car il faut que les utilisateurs puissent modifier les fichiers</summary>
+<img src="">
+</details>
+
+<details>
+<summary>Pour déterminer les utilisateurs autorisés, cliquer sur "Select a principal" et entrer le nom du groupe qui aura acces</summary>
+<img src="">
+</details>
+
+
 
 
 ## GPO
