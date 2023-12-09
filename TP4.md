@@ -5,13 +5,17 @@ _Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est p
 _de donner des accès en lecture seule, en lecture et écriture ainsi qu’un ‘full access’._
 _Quelle est la différence entre ces trois niveaux de privilèges?_
 
-Autorisation NTFS sur les dossier | Possibilités offertes à l'utilisateur
+Autorisation NTFS sur les dossiers | Possibilités offertes à l'utilisateur
 --------------------------------- | -------------------------------------
 Lecture  | Afficher les fichiers et les sous-dossiers contenus dans le dossier ainsi que les attributs, l'appropriation et les autorisations associés au dossier
 Ecriture | Créer des fichier et sous-dossiers dans le dossier, modifier les attributs du dossier et afficher l'appropriation et les autorisations associées au dossier
 Contrôle total | Modifier les autorisations, prendre possession d'un dossier, supprimer des sous-dossiers et des fichiers et effectuer les opérations permises par toutes les autres autorisations NTFS sur les dossiers
 
-
+Autorisation NTFS sur les fichiers | Possibilités offertes à l'utilisateur
+--------------------------------- | -------------------------------------
+Lecture  | Afficher le fichier et afficher les attributs, l'appropriation et les autorisations associés au fichier
+Ecriture | Remplacer le fichier, modifier les attributs du fichier et afficher l'appropriation et les autorisations associées au ficheir
+Contrôle total | Modifier les autorisations, prendre possession d'un fichier et effectuer les opérations permises par toutes les autres autorisations NTFS sur les fichiers
 début tp4
 
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/77dd82e2-c6e5-4ec8-bd88-8933a14e4d2d)
