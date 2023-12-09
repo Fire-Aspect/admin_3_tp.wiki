@@ -32,6 +32,11 @@
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/8b874c91-67b2-42cc-bcd3-4672f3958e7c">
 </details>
 
+<details>
+<summary>Confirmer et creer</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/c058ec25-beaa-4df2-af36-7ef81695f853">
+</details>
+
 
 
 
@@ -77,7 +82,7 @@ début tp4
 
 
 
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/c058ec25-beaa-4df2-af36-7ef81695f853)
+
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/f7cc5904-30a5-4814-85b8-0757b516c20b)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/d60655ba-7e21-4e4f-ba5a-704d74f66d21)
 
