@@ -10,6 +10,9 @@ Pour les permissions, sélectionner tout sauf full control, car il faut que les 
 
 Pour déterminer les utilisateurs autorisés, cliquer sur "Select a principal" et entrer le nom du groupe qui aura acces
 
+
+## GPO
+
 # 2)Exécution automatique du script
 # 3)Aller plus loin
 **_Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible_**
