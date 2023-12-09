@@ -7,10 +7,6 @@
 |Antoine Moens Pennewaert|
 |Carlos Antonio Iglesias Garcia|
 
-<details>
-<summary></summary>
-<img src="">
-</details>
 
 <details>
 <summary>Connectez-vous sur l'interface server manager du serveur windows</summary>
