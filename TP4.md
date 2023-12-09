@@ -2,6 +2,8 @@
 
 creer le dossier à être partagé
 
+Dans le server manager, selectionner "file and storage devices", puis "Shares". Dans cette fenetre, faire un clic droit->create new share
+
 # 2)Exécution automatique du script
 # 3)Aller plus loin
 **_Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible_**
