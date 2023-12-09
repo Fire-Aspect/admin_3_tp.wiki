@@ -1,4 +1,7 @@
 # 1)File sharing
+
+creer le dossier à être partagé
+
 # 2)Exécution automatique du script
 # 3)Aller plus loin
 **_Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible_**
