@@ -42,11 +42,23 @@
 
 ## GPO
 
-Creer une nouvelle GPO
+<details>
+<summary>Creer une nouvelle GPO</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/f7cc5904-30a5-4814-85b8-0757b516c20b">
+</details>
 
-Aller dans User Configuration->Preferences->Windows Settings->Drive Maps
+<details>
+<summary>Aller dans User Configuration->Preferences->Windows Settings->Drive Maps</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/d60655ba-7e21-4e4f-ba5a-704d74f66d21">
+</details>
 
-Dans cette fenetre, creer un nouveau Mapped Drive
+
+
+<details>
+<summary>Dans cette fenetre, creer un nouveau Mapped Drive</summary>
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/3ac90157-6eb7-49aa-a025-1a6b4f12bb7e">
+</details>
+
 
 ->étapes suivantes a determiner
 
@@ -83,10 +95,10 @@ début tp4
 
 
 
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/f7cc5904-30a5-4814-85b8-0757b516c20b)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/d60655ba-7e21-4e4f-ba5a-704d74f66d21)
+![image]()
+![image]()
 
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/3ac90157-6eb7-49aa-a025-1a6b4f12bb7e)
+![image]()
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/4cc5669b-6707-4854-bb12-5f1493e5e3b0)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/308637e4-66bf-4d0e-bae5-6ad2d799d13a)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/135b73d0-2931-48b4-aaf3-4ac68094051b)
