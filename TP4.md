@@ -1,8 +1,15 @@
 # 1)File sharing
 # 2)Exécution automatique du script
 # 3)Aller plus loin
+_Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible_
+_de donner des accès en lecture seule, en lecture et écriture ainsi qu’un ‘full access’._
+_Quelle est la différence entre ces trois niveaux de privilèges?_
 
-
+Autorisation NTFS sur les dossier | Possibilités offertes à l'utilisateur
+--------------------------------- | -------------------------------------
+Lecture  | Afficher les fichiers et les sous-dossiers contenus dans le dossier ainsi que les attributs, l'appropriation et les autorisations associés au dossier
+Ecriture | Créer des fichier et sous-dossiers dans le dossier, modifier les attributs du dossier et afficher l'appropriation et les autorisations associées au dossier
+Contrôle total | Modifier les autorisations, prendre possession d'un dossier, supprimer des sous-dossiers et des fichiers et effectuer les opérations permises par toutes les autres autorisations NTFS sur les dossiers
 
 
 début tp4
