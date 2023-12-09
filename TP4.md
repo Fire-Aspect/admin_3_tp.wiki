@@ -8,23 +8,28 @@
 
 <details>
 <summary>Dans le server manager, selectionner "file and storage devices", puis "Shares". Dans cette fenetre, faire un clic droit->create new share</summary>
-<img src="">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/77dd82e2-c6e5-4ec8-bd88-8933a14e4d2d">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/26132a15-1003-4644-a682-2f330f887226">
 </details>
+
 
 
 <details>
 <summary>Options de création: Quick, Selectionner le chemin du dossier à partager, puis donner un nom au partage</summary>
-<img src="">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/11c3ece7-87c0-4ede-9465-5d7f329413f6">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/27821653-262c-45d5-82b8-1e2653e61db3">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/de890083-dfdc-47eb-a28c-8e97638b3090">
 </details>
 
 <details>
 <summary>Pour les permissions, sélectionner tout sauf full control, car il faut que les utilisateurs puissent modifier les fichiers</summary>
-<img src="">
+
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/33052d24-c27e-4473-9196-34bc6ee04e25">
 </details>
 
 <details>
 <summary>Pour déterminer les utilisateurs autorisés, cliquer sur "Select a principal" et entrer le nom du groupe qui aura acces</summary>
-<img src="">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/8b874c91-67b2-42cc-bcd3-4672f3958e7c">
 </details>
 
 
@@ -69,13 +74,9 @@ L'Explorateur de fichiers Windows offre une approche conviviale et rapide pour p
 
 début tp4
 
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/77dd82e2-c6e5-4ec8-bd88-8933a14e4d2d)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/26132a15-1003-4644-a682-2f330f887226)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/11c3ece7-87c0-4ede-9465-5d7f329413f6)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/27821653-262c-45d5-82b8-1e2653e61db3)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/de890083-dfdc-47eb-a28c-8e97638b3090)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/8b874c91-67b2-42cc-bcd3-4672f3958e7c)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/33052d24-c27e-4473-9196-34bc6ee04e25)
+
+
+
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/c058ec25-beaa-4df2-af36-7ef81695f853)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/f7cc5904-30a5-4814-85b8-0757b516c20b)
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/d60655ba-7e21-4e4f-ba5a-704d74f66d21)
