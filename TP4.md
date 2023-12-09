@@ -1,9 +1,10 @@
 # 1)File sharing
 # 2)Exécution automatique du script
 # 3)Aller plus loin
-_Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible_
-_de donner des accès en lecture seule, en lecture et écriture ainsi qu’un ‘full access’._
-_Quelle est la différence entre ces trois niveaux de privilèges?_
+**_Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible_**
+**_de donner des accès en lecture seule, en lecture et écriture ainsi qu’un ‘full access’._**
+**_Quelle est la différence entre ces trois niveaux de privilèges?_**
+
 
 Autorisation NTFS sur les dossiers | Possibilités offertes à l'utilisateur
 --------------------------------- | -------------------------------------
@@ -16,6 +17,15 @@ Autorisation NTFS sur les fichiers | Possibilités offertes à l'utilisateur
 Lecture  | Afficher le fichier et afficher les attributs, l'appropriation et les autorisations associés au fichier
 Ecriture | Remplacer le fichier, modifier les attributs du fichier et afficher l'appropriation et les autorisations associées au ficheir
 Contrôle total | Modifier les autorisations, prendre possession d'un fichier et effectuer les opérations permises par toutes les autres autorisations NTFS sur les fichiers
+
+
+_**Il est possible de paramètrer le partage de fichiers au travers de l’explorateur de**_
+_**fichier Windows ou du gestionnaire de serveur. Quel est la différence entre ces deux**_
+_**méthodes? **_
+
+L'Explorateur de fichiers Windows offre une approche conviviale et rapide pour partager des fichiers, idéale pour des configurations simples où la gestion avancée n'est pas nécessaire. En revanche, le Gestionnaire de serveur propose une interface centralisée, permettant aux administrateurs une gestion fine et avancée des partages, incluant des options telles que la configuration des autorisations NTFS, des quotas de fichiers, et d'autres paramètres sophistiqués. Le choix entre les deux dépend du niveau de contrôle requis dans un environnement Windows Server, adaptant ainsi la méthode de partage à la complexité des besoins spécifiques.
+
+
 début tp4
 
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/77dd82e2-c6e5-4ec8-bd88-8933a14e4d2d)
