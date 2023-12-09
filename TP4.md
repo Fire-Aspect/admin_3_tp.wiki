@@ -6,6 +6,10 @@ Dans le server manager, selectionner "file and storage devices", puis "Shares". 
 
 Options de création: Quick, Selectionner le chemin du dossier à partager, puis donner un nom au partage
 
+Pour les permissions, sélectionner tout sauf full control, car il faut que les utilisateurs puissent modifier les fichiers
+
+Pour déterminer les utilisateurs autorisés, cliquer sur "Select a principal" et entrer le nom du groupe qui aura acces
+
 # 2)Exécution automatique du script
 # 3)Aller plus loin
 **_Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible_**
