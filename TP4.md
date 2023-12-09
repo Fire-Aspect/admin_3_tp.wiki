@@ -13,6 +13,14 @@ Pour déterminer les utilisateurs autorisés, cliquer sur "Select a principal" e
 
 ## GPO
 
+Creer une nouvelle GPO
+
+Aller dans User Configuration->Preferences->Windows Settings->Drive Maps
+
+Dans cette fenetre, creer un nouveau Mapped Drive
+
+->étapes suivantes a determiner
+
 # 2)Exécution automatique du script
 # 3)Aller plus loin
 **_Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible_**
