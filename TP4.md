@@ -64,7 +64,13 @@ Il faut d'abord creer le dossier à être partagé, comme un dossier normal
 <details>
 <summary>Dans cette fenetre, creer un nouveau Mapped Drive</summary>
 <img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/3ac90157-6eb7-49aa-a025-1a6b4f12bb7e">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/4cc5669b-6707-4854-bb12-5f1493e5e3b0)![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/308637e4-66bf-4d0e-bae5-6ad2d799d13a">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/135b73d0-2931-48b4-aaf3-4ac68094051b">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/7e68e006-7023-4dee-9de7-d8f2d3025f15">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/ff014395-8812-40ae-be1c-83c343bb7949">
+<img src="https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/9eb66398-4fc7-48b2-bf0d-dac6651a33a4">
 </details>
+
 
 ça marche t'as vu
 
@@ -98,20 +104,7 @@ _**méthodes? **_
 L'Explorateur de fichiers Windows offre une approche conviviale et rapide pour partager des fichiers, idéale pour des configurations simples où la gestion avancée n'est pas nécessaire. En revanche, le Gestionnaire de serveur propose une interface centralisée, permettant aux administrateurs une gestion fine et avancée des partages, incluant des options telles que la configuration des autorisations NTFS, des quotas de fichiers, et d'autres paramètres sophistiqués. Le choix entre les deux dépend du niveau de contrôle requis dans un environnement Windows Server, adaptant ainsi la méthode de partage à la complexité des besoins spécifiques.
 
 
-début tp4
 
 
 
-
-
-![image]()
-![image]()
-
-![image]()
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/4cc5669b-6707-4854-bb12-5f1493e5e3b0)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/308637e4-66bf-4d0e-bae5-6ad2d799d13a)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/135b73d0-2931-48b4-aaf3-4ac68094051b)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/7e68e006-7023-4dee-9de7-d8f2d3025f15)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/ff014395-8812-40ae-be1c-83c343bb7949)
-![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/9eb66398-4fc7-48b2-bf0d-dac6651a33a4)
 
