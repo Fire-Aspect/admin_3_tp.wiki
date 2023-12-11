@@ -78,6 +78,9 @@ Il faut d'abord creer le dossier à être partagé, comme un dossier normal
 
 
 # 2)Exécution automatique du script
+
+Cette étape à déjà été réalisée lors du TP3
+
 # 3)Aller plus loin
 **_Lorsque vous définissez les droits NTFS sur un dossier ou un fichier, il est possible_**
 **_de donner des accès en lecture seule, en lecture et écriture ainsi qu’un ‘full access’._**
