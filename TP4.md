@@ -70,7 +70,6 @@ Il faut d'abord creer le dossier à être partagé, comme un dossier normal
 
 ![image](https://github.com/Fire-Aspect/admin_3_tp/assets/93054207/1525aae6-45a1-4995-8862-e5d1a0dde365)
 
-->étapes suivantes a determiner
 
 # 2)Exécution automatique du script
 # 3)Aller plus loin
