@@ -1,9 +1,16 @@
+
+|Auteurs|
+|---|
+|Lucas Pironet|
+|Mounir Jebbari|
+|Antoine Moens Pennewaert|
+|Carlos Antonio Iglesias Garcia|
+
+
 # 1)File sharing
 
-<details>
-<summary>creer le dossier à être partagé</summary>
-<img src="">
-</details>
+Il faut d'abord creer le dossier à être partagé, comme un dossier normal
+
 
 
 <details>
